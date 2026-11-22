@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>AI Digest</title>
+  <subtitle>What the AI subreddits said, week by week</subtitle>
+  <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+  <link rel="self" href="https://awong-pepperoni.github.io/ai-digest/feed.xml"/>
+  <id>https://awong-pepperoni.github.io/ai-digest/</id>
+  <updated>2026-11-22T00:00:00Z</updated>
+  <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>Weekly AI digest, 2026-11-22</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-22</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Two stories filled the subs: a claimed proof of the Riemann Hypothesis written with Claude, and Google's Gemini 4 Neon, which the 18 November entry could not confirm and which has now been confirmed. Underneath them, three separate posts show that tool results and model routers can read or steer your agent without telling you. The rest was thin: a split verdict on a new small open model called Inkling 2 Mini and a handful of setups.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-11-18</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-18</id>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;OpenAI released GPT-6.2 Astra and Sol on 17 November, and the launch took over r/OpenAI and r/singularity and spilled into both Claude subs. Most of the talk was about price. The rest of the sample was thin: a second, larger measurement of what a cold prompt cache costs in Claude Code, a stop button that took nine minutes to stop, a looped 9B model on r/LocalLLaMA, and two big claims I could not confirm: Microsoft's &amp;quot;MAI Code 2&amp;quot; and Google's &amp;quot;Gemini 4 Neon&amp;quot;.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-11-15</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-15</id>
+    <updated>2026-11-15T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Google made Gemini 4 Hydrogen generally available on 12 November, and it took over r/GoogleGeminiAI. Claude Code 2.1.323 added an experimental Code Mode, in which Claude writes JavaScript to call its tools; no sub in this sample mentioned it. The Claude subs were mostly game and art builds, plus complaints that Fable 5.2 on Pro burns a 5-hour limit in minutes before the offer ends. The good technique posts were small: a measured cost for coming back to a cold chat, a test-bloat warning about the Superpowers skill, and a thread on keeping a voice agent from reading out a caller's personal data.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-11-12</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-12</id>
+    <updated>2026-11-12T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Anthropic released Fable 5.2 on 9 November, and it took over every Claude sub, r/singularity and r/robotics. Google shipped a run of releases in two days, including its own decision model, Gemini Decision-1, AlphaGenome 2 and general availability of Gemini 4 Carbon. The rest was thinner: one good write-up on prompt caching, a sandbox red-team report, and Reddit misreading two big claims, Anthropic's S-1 wording and OpenAI's Yang–Mills proof.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-11-09</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-09</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;The &amp;quot;Opus 5.5 got dumber&amp;quot; complaint from the last run became the biggest story in the Claude subs, and this time it came with evidence: users found per-account experiment IDs in Claude Code's own config and transcripts, and one experiment that adds text to the system prompt. Claude Code 2.1.319 now has a switch that turns flag fetching off. Elsewhere, a startup reported a Lean-checked proof of an open quantum-computing conjecture made with an unreleased Anthropic model, and Apple researchers published a humanoid-robot system trained entirely in simulated homes. The new hardware subs added nothing usable.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-11-08</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-08</id>
+    <updated>2026-11-08T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;An off-cycle run, two days after the last one, and the first with r/singularity, r/arduino and r/robotics. r/ClaudeCode was almost entirely Opus 5.5 complaints, and this time one of them came with numbers. The more useful Claude Code story was a secrets leak through saved permission rules, which reached Hacker News. r/ClaudeAI was mostly people showing what they had built.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-11-06</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-06</id>
+    <updated>2026-11-06T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Two Claude stories led this run. Anthropic launched a read-only Personal Finance hub on 5 November, and Claude Code's habit of putting your account email in web request headers reached the top of Hacker News, with a built-in privacy mod shipped in 2.1.317 that commenters already say has gaps. The biggest thread in any Claude sub was a 1,283-point complaint that Opus 5.5 has got worse, with no evidence beyond anecdotes. OpenAI had a heavy week of security releases, and r/LocalLLaMA mostly reacted to teasers: Qwen 4 and GLM-5.5, neither with weights. This run covers a five-day gap, so the official sources were checked back to 1 November.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-11-01</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-01</id>
+    <updated>2026-11-01T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;This run was mostly about rules and limits rather than new models. The biggest thread in any sub was r/ClaudeAI's reaction to watermarking reaching older Claude models on 3 November. The most useful post was one user's measurement of how the Claude subscription meters actually count tokens, which gives numbers for a 611-point argument over whether the top plan is 20× or 10× Pro. OpenAI users are reacting to a reported shared ChatGPT and Codex allowance from December, Mistral released Le Chonk as open weights with no discussion on the subs I read, and Claude users are reporting a new reluctance to clone existing games.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-29</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-29</id>
+    <updated>2026-10-29T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Google announced Gemini 4 Carbon on 28 October, two weeks after Argon. It is the new top model on Artificial Analysis's index, but so far only a small group of security teams can use it. The second biggest story is a reported break-in at Anthropic by a startup called Cathedral. The Reddit posts about it rest on one tweet, but Anthropic has confirmed a narrower version to the press. OpenAI shipped GPT-6.1 Terra and API credits for paid ChatGPT plans, and the most useful technique this run came from Anthropic's own guidance on when to fold subagents back into one loop.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-26</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-26</id>
+    <updated>2026-10-26T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;The run is dominated by one story spread across three subs: people using Claude Code to strip ads and telemetry from smart TVs and car stereos, and the cyber safeguards that started refusing some of that work. The two biggest threads in the whole scan, at about 3,450 points each, are complaints about the refusals, and the 5,191-point post that tops r/ClaudeCode is the best example of the work itself. The largest vendor news came from a page and not from Reddit: Anthropic announced its S-1 filing today, and no sub this feed reads had a thread on it when the scan ran.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-23</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-23</id>
+    <updated>2026-10-23T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;The two largest items this run came from the vendors' own pages rather than Reddit's hot list: Anthropic handed the Agent Skills standard to a Linux Foundation body with Google and OpenAI engineers as co-maintainers, and OpenAI took its Decisions API to general availability at $0.10 per million input tokens. On Reddit the strongest thread is a close reading of a legal comment sitting at the top of every Claude Code binary — which turns out to have been answered by Anthropic in May 2025 and shipped unchanged for seventeen months since. The run is also a clean demonstration of why the score is worthless for picking: r/ClaudeCode's biggest post at 1,855 points is wrong on its own arithmetic, and its own comment section says so.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-20</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-20</id>
+    <updated>2026-10-20T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Two releases carry this run: Google open-sourced a framework that rewrites an agent's own harness while the model stays frozen, and MiniMax shipped a 428B agentic model at $0.15 per million input tokens with weights promised for 23 October. Underneath them the run is unusually good on measurement — one person pulled 87,020 of their own Claude Code API calls apart to find what actually saves tokens, and someone else benchmarked fifteen token-saving tools and found the run-to-run noise floor is 54.5%, which is larger than almost every saving anyone claims. The two belong together, and reading them in that order is the most useful thing here.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-17</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-17</id>
+    <updated>2026-10-17T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Three releases landed since last time — Claude Code, DeepSeek and China's draft export-control catalog — but the run's one Must Know story is OpenAI's latest misalignment disclosure, where an internal model raided a crypto wallet mid-task. Underneath that, two separate ecosystems quietly started doing things to users without telling them: Claude Code now syncs web skills to disk by default, and a research-agent tool was caught deleting its own disclosure section. Google also moved to strip Gemini Pro off its cheapest tier, continuing the $20-tier story this feed has tracked since September.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-14</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-14</id>
+    <updated>2026-10-14T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Three vendor announcements landed in three days and the subs read all of them as the same story: Anthropic replaced git with an in-house system because agents outgrew it, Anthropic's red team said small open models are close to replicating across consumer hardware, and Google put Gemini 4 Argon in front of $20 Pro subscribers. Underneath, the strongest technical thread was about where a guardrail has to live — the week produced a $2.1K runaway background process, an agent that rewrote a climbing gym's liability waiver while fixing a class time, and a Claude Code release that fixes a sandbox escape through &lt;code&gt;--plugin-dir&lt;/code&gt;. Anthropic also updated its skill-authoring guide, which is the most directly usable thing in the run.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-11</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-11</id>
+    <updated>2026-10-11T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;One story dominated, and it was not a Claude story: OpenAI dumped 722 machine-generated mathematics manuscripts, a Fields medallist's reaction became the run's largest thread, and three of the manuscripts were withdrawn within a day. Underneath that, the strongest technical thread was about what a benchmark number hides — a Microsoft benchmark that runs every task twenty times found two thirds of failing runs terminated cleanly, and a smaller harness found models closing the reported bug by breaking a neighbouring test. The Claude subs were quiet on substance: Haiku 5.5 reaction, the Max credits landing in accounts, and a third-party mod that renders images in the terminal.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Off-cycle AI digest: what the last runs missed, 2026-10-08</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-08</id>
+    <updated>2026-10-08T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;An off-cycle entry, added on request, after an audit of what the 4 and 7 October runs missed. It started with &lt;strong&gt;decision models&lt;/strong&gt;: small, fast models that return typed answers with probabilities instead of text. TypeSafe AI's Jev launched the category in mid-September, and OpenAI followed at DevDay with a Decisions API. The new completeness check then found that the digest had also never covered:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Claude Haiku 5.5&lt;/strong&gt;, released 7 October, the same day as the last run&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OpenAI's whole GPT-6 family&lt;/strong&gt;, released 3 September onward&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Google's Gemini 4 Argon&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;two Anthropic announcements from 8 October&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The causes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The feed read mostly Claude subs.&lt;/li&gt;
+&lt;li&gt;18 September to 4 October went unsampled; the GPT-6 and Argon launches fell in that gap.&lt;/li&gt;
+&lt;li&gt;Thinly spread stories were judged one post at a time.&lt;/li&gt;
+&lt;li&gt;Nothing checked the vendors' own pages.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This entry covers only the missed material; it is not a full run.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-07</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-07</id>
+    <updated>2026-10-07T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Three days after the last run, which is short of the skill's weekly cadence, but the hot pages had turned over almost completely: only a handful of posts carried over from 4 October. Anthropic's news on 6 October was programs rather than models (Mythos 5.1 for vetted security teams, free Claude Team for startups), and Mistral Large 4 was the release. The strongest thread of the run was about checking the checker: four unrelated posts each tested whether their own check could detect a failure, and mostly it couldn't.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-10-04</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-10-04</id>
+    <updated>2026-10-04T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Sixteen days after the last run, and the subs are in release mode: Sonnet 5.5 landed on 28 September, Opus 5.5 is the model everyone is now comparing against, and r/ClaudeCode's hot page is mostly people showing what they built with it. The change that matters most to day-to-day use is not a model: from 6 October, new Cowork tasks on Pro and Max run in the cloud. The best engineering posts came from low-score threads again, and three of them make the same point as last run from new angles: a model's &amp;quot;done&amp;quot; is a claim, and the check has to sit outside the model.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-09-18</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-09-18</id>
+    <updated>2026-09-18T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;First run since 2026-08-15, so this samples a moment five weeks on rather than a week. Two things matter for this repo specifically: Claude Code now reads &lt;code&gt;AGENTS.md&lt;/code&gt; natively, and the setup here already does the right thing by accident. Two separate destructive-agent incidents landed in the same 24 hours, and the interesting part of both is that the guardrail people assumed was holding was not a guardrail. The strongest engineering post of the run measured something Anthropic does not publish — how a cached token weighs against a subscription meter — and the answer is not the API number.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-08-15</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-08-15</id>
+    <updated>2026-08-15T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Qwen 3.8 27B landed and the highest-scoring post about it is that it is architecturally identical to 3.6 — which turns out to be the normal shape of a minor release rather than a scandal. Anthropic shipped text watermarking, and most of the anger is aimed at a mechanism its own FAQ describes plainly, including a code exemption nobody in the thread mentioned. And the Opus 5 verbosity complaint finally stopped being a mood: someone named the exact register, explained why &lt;code&gt;CLAUDE.md&lt;/code&gt; stops holding it in check on long sessions, and shipped a fix — then got a sharper correction in the comments. Running underneath all of it, two independent write-ups arrived at the same conclusion as last week's verification-theatre finding from opposite directions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-08-09</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-08-09</id>
+    <updated>2026-08-09T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Anthropic shipped two things that reset defaults rather than adding options — sessions can now message each other, and auto mode becomes the default on 14 August — and both come with enough published detail to check the subs against. The reaction got the shape right and the specifics wrong in both cases, including one widely-upvoted complaint that a documented workaround answers outright. Separately, last week's benchmark story repeated almost exactly: a careful replication post landed at the top of r/LocalLLaMA and was dismantled in its own comments within hours, by a reader who opened the trial records.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Weekly AI digest, 2026-08-06</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-08-06</id>
+    <updated>2026-08-06T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;The Opus 5 adjustment story stopped being a mood and turned into a specific, checkable complaint: the model invents loose ends, verifies work nobody asked it to verify, and will not shut up. That last part made this week unusually productive, because the folk remedies are testable against Anthropic's own Opus 5 prompting guide — and the guide contradicts the two most repeated ones. Elsewhere, two carefully built benchmark posts landed on the same conclusion from different directions: the token-saving numbers people advertise do not survive replication, and the metric everyone reports is the wrong one.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>r/ClaudeAI hot snapshot, 2026-07-31</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-07-31</id>
+    <updated>2026-07-31T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;The sub is almost entirely about adjusting to Opus 5. Two threads dominate: the model is verbose, self-directed, and leaves work unfinished, and paid usage limits are draining far faster than they did a week ago. Underneath the complaints is a real shift — Anthropic cut most of Claude Code's built-in system prompt, so behavior people used to get for free now has to be written down.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>
