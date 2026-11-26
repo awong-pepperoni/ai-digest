@@ -5,8 +5,15 @@
   <link href="https://awong-pepperoni.github.io/ai-digest/"/>
   <link rel="self" href="https://awong-pepperoni.github.io/ai-digest/feed.xml"/>
   <id>https://awong-pepperoni.github.io/ai-digest/</id>
-  <updated>2026-11-22T00:00:00Z</updated>
+  <updated>2026-11-26T00:00:00Z</updated>
   <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>Weekly AI digest, 2026-11-26</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-26</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Maths claims ran every big thread this run: both OpenAI and Anthropic are said to have separated the complexity classes VP and VNP, and the Riemann Hypothesis Lean proof from the 22 November entry was said to have shrunk by 99.56%. None of it could be sourced here. The usable news was smaller: MCP servers can now ship skills to Claude Code, two model retirements were announced, and a rumoured Opus 5.6 turned out to be a good day for Opus 5.5.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Weekly AI digest, 2026-11-22</title>
     <link href="https://awong-pepperoni.github.io/ai-digest/"/>
