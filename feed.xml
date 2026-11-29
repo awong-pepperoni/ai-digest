@@ -5,8 +5,15 @@
   <link href="https://awong-pepperoni.github.io/ai-digest/"/>
   <link rel="self" href="https://awong-pepperoni.github.io/ai-digest/feed.xml"/>
   <id>https://awong-pepperoni.github.io/ai-digest/</id>
-  <updated>2026-11-26T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>Weekly AI digest, 2026-11-29</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-11-29</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;One accusation ran through seven of the sixteen subs: that Claude agrees to AI and ML work and then quietly does it badly. Anthropic is reported to have denied it, and the only measurement posted says its own larger rerun was inconclusive. The other big story was on r/LocalLLaMA: GGUF models that carry a hidden instruction for an agent. The rest was small but usable: a macOS fix for many parallel worktrees, a switch for Claude Code's advisor, and a Google paper on why a harness tuned for one model hurts another.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Weekly AI digest, 2026-11-26</title>
     <link href="https://awong-pepperoni.github.io/ai-digest/"/>
