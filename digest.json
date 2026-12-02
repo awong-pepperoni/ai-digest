@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-02",
   "meta": {
     "feed": "ai",
     "title": "AI Digest",
@@ -10,6 +10,7 @@
     "topics": {
       "mustknow": "Must know",
       "releases": "Releases",
+      "local": "Local",
       "tips": "Techniques",
       "setups": "Setups",
       "builds": "Builds",
@@ -24,6 +25,376 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-02",
+      "title": "Weekly AI digest",
+      "intro_html": "<p>Amazon released Ergo, a 1.1-trillion-parameter open-weight coding model, and it was the top story in four subs, though no one in them can run it at home. On the Claude side, Claude Code now auto-compacts at about 400K tokens instead of 1M by default, and the threads argued over whether that helps. The rest was small but usable: a 380-run benchmark of Opus handing work to Haiku, a malware campaign hidden in fake &quot;improved&quot; Claude Code skills, and Gemini 4 API prices doubling on 1 December.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Amazon released Ergo, a 1.1-trillion-parameter open-weight model built for coding and agents.</strong>",
+              "html": "<p><strong>Amazon released Ergo, a 1.1-trillion-parameter open-weight model built for coding and agents.</strong> An AWS employee posting it says it ranked first among US open-weight models on all seven coding benchmarks Amazon reported, and calls it the first model in a series.</p>\n<ul>\n<li><strong>Why it matters:</strong> commenters had not expected a near-frontier open-weight model from Amazon, and some say it is an option for companies that will not run Chinese open models. It led <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yaa0d8/\" target=\"_blank\" rel=\"noopener noreferrer\">r/LocalLLaMA (1,063 points)</a>, <a href=\"https://www.reddit.com/r/LocalLLM/comments/1yaawxq/\" target=\"_blank\" rel=\"noopener noreferrer\">r/LocalLLM (765)</a> and r/singularity, with an uncensored variant at 949 points. One commenter notes Amazon also rents the hardware to run it.</li>\n<li><strong>What you could use it for:</strong> a self-hosted or rented coding-agent backend for a team that wants open weights; SGLang and vLLM support it from day one, and a llama.cpp pull request (<a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yaxb35/\" target=\"_blank\" rel=\"noopener noreferrer\">#33485</a>) is open. It is not a local model for a 96 GB Mac: the default MXFP4 build is 626 GB.</li>\n<li><strong>Cost and speed:</strong> per the r/LocalLLM poster, who says they work at AWS, it is a mixture-of-experts model with 55B parameters active per token, a 1M-token context and 128K maximum output. Builds are 626 GB (MXFP4), 1.17 TB (MXFP8) and 2.22 TB (BF16), all claims from the post. The benchmark figures relayed in the thread are Amazon's own: 74.2% on DeepSWE, behind Kimi K3.1 Pro's 77.9% and ahead of Opus 5.5's 71.3%. Two of the six results listed are marked as independent (AutomationBench-AA 70.0, Briefcase-AA 1,615 Elo).</li>\n<li><strong>Caveats:</strong> every spec and score above is Amazon's or an Amazon employee's claim, not reproduced by anyone. The licence is Amazon's own &quot;Ergo Open-Weights License&quot; with an acceptable-use policy, not Apache or MIT. The most upvoted replies ask for a smaller version; the AWS poster says they are passing that on.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.reddit.com/r/LocalLLM/comments/1yaawxq/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/LocalLLM post</a>, which has the spec list and the sizes in one place.</li>\n</ul>",
+              "text": "Amazon released Ergo, a 1.1-trillion-parameter open-weight model built for coding and agents. An AWS employee posting it says it ranked first among US open-weight models on all seven coding benchmarks Amazon reported, and calls it the first model in a series. Why it matters: commenters had not expected a near-frontier open-weight model from Amazon, and some say it is an option for companies that will not run Chinese open models. It led r/LocalLLaMA (1,063 points) , r/LocalLLM (765) and r/singularity, with an uncensored variant at 949 points. One commenter notes Amazon also rents the hardware to run it. What you could use it for: a self-hosted or rented coding-agent backend for a team that wants open weights; SGLang and vLLM support it from day one, and a llama.cpp pull request ( #33485 ) is open. It is not a local model for a 96 GB Mac: the default MXFP4 build is 626 GB. Cost and speed: per the r/LocalLLM poster, who says they work at AWS, it is a mixture-of-experts model with 55B parameters active per token, a 1M-token context and 128K maximum output. Builds are 626 GB (MXFP4), 1.17 TB (MXFP8) and 2.22 TB (BF16), all claims from the post. The benchmark figures relayed in the thread are Amazon's own: 74.2% on DeepSWE, behind Kimi K3.1 Pro's 77.9% and ahead of Opus 5.5's 71.3%. Two of the six results listed are marked as independent (AutomationBench-AA 70.0, Briefcase-AA 1,615 Elo). Caveats: every spec and score above is Amazon's or an Amazon employee's claim, not reproduced by anyone. The licence is Amazon's own \"Ergo Open-Weights License\" with an acceptable-use policy, not Apache or MIT. The most upvoted replies ask for a smaller version; the AWS poster says they are passing that on. Read next: the r/LocalLLM post , which has the spec list and the sizes in one place. Verified that Amazon published \"Introducing Amazon Ergo\" on 1 December 2026 as \"a fully open-weights model\", against Amazon's launch page ; parameter counts, context, licence name and benchmarks were not in the part of the page read, so they are Single source (the AWS poster).",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> that Amazon published &quot;Introducing Amazon Ergo&quot; on 1 December 2026 as &quot;a fully open-weights model&quot;, against <a href=\"https://www.aboutamazon.com/amazon-ergo\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon's launch page</a>; parameter counts, context, licence name and benchmarks were not in the part of the page read, so they are Single source (the AWS poster).</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA",
+                "r/LocalLLM",
+                "aboutamazon.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Claude Code now compacts at about 400K tokens by default on most 1M-context models, instead of at 1M.</strong>",
+              "html": "<p><strong>Claude Code now compacts at about 400K tokens by default on most 1M-context models, instead of at 1M.</strong> You can set it back with <code>/autocompact 1m</code>.</p>\n<ul>\n<li><strong>Why it matters:</strong> anyone running long Claude Code sessions will see compaction start much earlier. It drew <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1yapctf/\" target=\"_blank\" rel=\"noopener noreferrer\">a 248-point r/ClaudeCode thread</a>, <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yamnk8/\" target=\"_blank\" rel=\"noopener noreferrer\">an r/ClaudeAI thread</a> and a third asking about the timing, and commenters split on it.</li>\n<li><strong>What you could use it for:</strong> check what you are on with <code>/autocompact</code> and no value, or the new &quot;Auto-compact window&quot; row in <code>/config</code>. Keep 400K for ordinary coding, and raise it for sessions that read huge documents, which is one commenter's work case. Whatever the threshold, a commenter suggests keeping a short list of what has been tried and ruled out, because a summary that drops failed attempts leads the agent to repeat them.</li>\n<li><strong>Cost and speed:</strong> the release note quoted in the thread says &quot;Quality should stay the same for most tasks at lower usage and cost&quot;. A commenter counters that cache writes cost 2× and cache reads 0.05×, so compacting is not always cheaper. A separate <a href=\"https://openrouter.ai/blog/tutorials/context-rot/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenRouter test</a>, posted to <a href=\"https://www.reddit.com/r/LLMDevs/comments/1yaxt8y/\" target=\"_blank\" rel=\"noopener noreferrer\">r/LLMDevs</a>, is relevant: single-fact recall held to about 900K tokens, but counting events fell from 67% at about 20K to 27% at about 600K, and chunked compaction scored 54/60 against 49/60 for full history at 2M characters.</li>\n<li><strong>Caveats:</strong> the thread's cynical reading is that it saves Anthropic compute; no one posted a measurement on Claude Code itself. A commenter says it is still rolling out, and is already on with a third-party provider or with telemetry off. OpenRouter calls its own numbers directional, from five models on synthetic sessions.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1yapctf/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/ClaudeCode thread</a>, for the arguments on both sides.</li>\n</ul>",
+              "text": "Claude Code now compacts at about 400K tokens by default on most 1M-context models, instead of at 1M. You can set it back with /autocompact 1m . Why it matters: anyone running long Claude Code sessions will see compaction start much earlier. It drew a 248-point r/ClaudeCode thread , an r/ClaudeAI thread and a third asking about the timing, and commenters split on it. What you could use it for: check what you are on with /autocompact and no value, or the new \"Auto-compact window\" row in /config . Keep 400K for ordinary coding, and raise it for sessions that read huge documents, which is one commenter's work case. Whatever the threshold, a commenter suggests keeping a short list of what has been tried and ruled out, because a summary that drops failed attempts leads the agent to repeat them. Cost and speed: the release note quoted in the thread says \"Quality should stay the same for most tasks at lower usage and cost\". A commenter counters that cache writes cost 2× and cache reads 0.05×, so compacting is not always cheaper. A separate OpenRouter test , posted to r/LLMDevs , is relevant: single-fact recall held to about 900K tokens, but counting events fell from 67% at about 20K to 27% at about 600K, and chunked compaction scored 54/60 against 49/60 for full history at 2M characters. Caveats: the thread's cynical reading is that it saves Anthropic compute; no one posted a measurement on Claude Code itself. A commenter says it is still rolling out, and is already on with a third-party provider or with telemetry off. OpenRouter calls its own numbers directional, from five models on synthetic sessions. Read next: the r/ClaudeCode thread , for the arguments on both sides. Verified against the Claude Code changelog , 2.1.334: \"Changed auto-compact's per-model auto setting to near 400K on most current 1M models\" and \"Added an Auto-compact window row to /config \". The OpenRouter figures are Verified against its post; the rollout detail is Single source.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\" target=\"_blank\" rel=\"noopener noreferrer\">the Claude Code changelog</a>, 2.1.334: &quot;Changed auto-compact's per-model auto setting to near 400K on most current 1M models&quot; and &quot;Added an Auto-compact window row to <code>/config</code>&quot;. The OpenRouter figures are <strong>Verified</strong> against its post; the rollout detail is Single source.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeCode",
+                "r/ClaudeAI",
+                "openrouter.ai",
+                "r/LLMDevs",
+                "GitHub"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Releases and changes",
+          "category": "releases",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Gemini 4 Carbon and Argon API prices doubled on 1 December, to $4 input and $20 output per million tokens.</strong>",
+              "html": "<p><strong>Gemini 4 Carbon and Argon API prices doubled on 1 December, to $4 input and $20 output per million tokens.</strong> <a href=\"https://www.reddit.com/r/GoogleGeminiAI/comments/1ya0i4n/\" target=\"_blank\" rel=\"noopener noreferrer\">The r/GoogleGeminiAI post</a> says both launched at half price &quot;through November 30&quot; and that Carbon now costs more per token than Neon. The poster adds that Gemini 3.8 Flash moves up to Hydrogen's $1.50 / $7.50 on 1 January.</p>",
+              "text": "Gemini 4 Carbon and Argon API prices doubled on 1 December, to $4 input and $20 output per million tokens. The r/GoogleGeminiAI post says both launched at half price \"through November 30\" and that Carbon now costs more per token than Neon. The poster adds that Gemini 3.8 Flash moves up to Hydrogen's $1.50 / $7.50 on 1 January. Verified for the $4 / $20 standard rates against Google's pricing page ; the introductory-rate end date and the January change are Single source.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the $4 / $20 standard rates against <a href=\"https://aistudio.google.com/docs/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">Google's pricing page</a>; the introductory-rate end date and the January change are Single source.</p>",
+              "updated": null,
+              "sources": [
+                "r/GoogleGeminiAI",
+                "aistudio.google.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Dario Amodei published &quot;We Must Pace the Frontier, Part 2&quot;, which says Anthropic has delayed pretraining its next model by at least six weeks.</strong>",
+              "html": "<p><strong>Dario Amodei published &quot;We Must Pace the Frontier, Part 2&quot;, which says Anthropic has delayed pretraining its next model by at least six weeks.</strong> The essay proposes five principles for frontier AI law, including mandatory testing, embedded evaluators and a 60-to-90-day waiting period. Most of <a href=\"https://www.reddit.com/r/OpenAI/comments/1yatn2d/\" target=\"_blank\" rel=\"noopener noreferrer\">the 436-point r/OpenAI thread</a> is sarcasm about labs calling for slowdowns; one commenter asks people to read the essay first. <a href=\"https://www.reddit.com/r/claudexplorers/comments/1y9e19n/\" target=\"_blank\" rel=\"noopener noreferrer\">An r/claudexplorers post</a> also says over 100 staff moved to safety work, which I did not check.</p>",
+              "text": "Dario Amodei published \"We Must Pace the Frontier, Part 2\", which says Anthropic has delayed pretraining its next model by at least six weeks. The essay proposes five principles for frontier AI law, including mandatory testing, embedded evaluators and a 60-to-90-day waiting period. Most of the 436-point r/OpenAI thread is sarcasm about labs calling for slowdowns; one commenter asks people to read the essay first. An r/claudexplorers post also says over 100 staff moved to safety work, which I did not check. Verified for the essay and the six-week delay against darioamodei.com (dated November 2026); the staffing figure is Unconfirmed. Nothing about it was on Anthropic's news page.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the essay and the six-week delay against <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\" target=\"_blank\" rel=\"noopener noreferrer\">darioamodei.com</a> (dated November 2026); the staffing figure is Unconfirmed. Nothing about it was on Anthropic's news page.</p>",
+              "updated": null,
+              "sources": [
+                "r/OpenAI",
+                "r/claudexplorers",
+                "darioamodei.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Google's Antigravity terms now explicitly allow calling its CLI (<code>agy -p</code>) from another agent such as Claude Code or Codex CLI.</strong>",
+              "html": "<p><strong>Google's Antigravity terms now explicitly allow calling its CLI (<code>agy -p</code>) from another agent such as Claude Code or Codex CLI.</strong> <a href=\"https://www.reddit.com/r/GeminiAI/comments/1ya6akz/\" target=\"_blank\" rel=\"noopener noreferrer\">The 305-point r/GeminiAI post</a> also says a suspension for an Antigravity violation does not touch the rest of a Google account. A commenter quotes the clause: &quot;calling it as a tool or subagent from another harness, using the Antigravity CLI in headless mode&quot; is permitted, but &quot;repurposing the Antigravity harness to act as a raw model proxy for an external agent loop&quot; is not, and they call the line between the two unclear. Others say it was always allowed and the wording only clarifies it; one says the old FAQ forbade it.</p>",
+              "text": "Google's Antigravity terms now explicitly allow calling its CLI ( agy -p ) from another agent such as Claude Code or Codex CLI. The 305-point r/GeminiAI post also says a suspension for an Antigravity violation does not touch the rest of a Google account. A commenter quotes the clause: \"calling it as a tool or subagent from another harness, using the Antigravity CLI in headless mode\" is permitted, but \"repurposing the Antigravity harness to act as a raw model proxy for an external agent loop\" is not, and they call the line between the two unclear. Others say it was always allowed and the wording only clarifies it; one says the old FAQ forbade it. Reported · Antigravity terms not opened.",
+              "status": "reported",
+              "status_html": "<p>Reported · <a href=\"https://antigravity.google/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Antigravity terms</a> not opened.</p>",
+              "updated": null,
+              "sources": [
+                "r/GeminiAI",
+                "antigravity.google"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>GPT-6.2 Astra and GPT-6 Astra are said to be the first models to solve the UK AI Security Institute's hardest cyber evaluation, at about $50.</strong>",
+              "html": "<p><strong>GPT-6.2 Astra and GPT-6 Astra are said to be the first models to solve the UK AI Security Institute's hardest cyber evaluation, at about $50.</strong> <a href=\"https://www.reddit.com/r/singularity/comments/1yaj7qx/\" target=\"_blank\" rel=\"noopener noreferrer\">The r/singularity post</a> is a gallery; commenters say the test took five months to build, and one links <a href=\"https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours\" target=\"_blank\" rel=\"noopener noreferrer\">a Guardian article</a> saying it took about five hours.</p>",
+              "text": "GPT-6.2 Astra and GPT-6 Astra are said to be the first models to solve the UK AI Security Institute's hardest cyber evaluation, at about $50. The r/singularity post is a gallery; commenters say the test took five months to build, and one links a Guardian article saying it took about five hours. Reported · neither the Guardian piece nor AISI's own report was opened.",
+              "status": "reported",
+              "status_html": "<p>Reported · neither the Guardian piece nor AISI's own report was opened.</p>",
+              "updated": null,
+              "sources": [
+                "r/singularity",
+                "theguardian.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Sonnet 4.5 was retired from Anthropic's API on 30 November, according to an r/claudexplorers poster.</strong>",
+              "html": "<p><strong>Sonnet 4.5 was retired from Anthropic's API on 30 November, according to an r/claudexplorers poster.</strong> <a href=\"https://www.reddit.com/r/claudexplorers/comments/1y8pte9/\" target=\"_blank\" rel=\"noopener noreferrer\">The thread</a> says Bedrock access ended too for some users, and that OpenRouter still served it at the time; another commenter expects a further cutoff in April 2027.</p>",
+              "text": "Sonnet 4.5 was retired from Anthropic's API on 30 November, according to an r/claudexplorers poster. The thread says Bedrock access ended too for some users, and that OpenRouter still served it at the time; another commenter expects a further cutoff in April 2027. Single source · not checked against Anthropic's deprecation page.",
+              "status": "single-source",
+              "status_html": "<p>Single source · not checked against Anthropic's deprecation page.</p>",
+              "updated": null,
+              "sources": [
+                "r/claudexplorers"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Local models",
+          "category": "local",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Mallard 1.0 (9B and 27B) cuts the KV cache 5.2× against Qwen3.8 with similar scores, so its full 262K context fits in 3.3 GB on the 27B.</strong>",
+              "html": "<p><strong>Mallard 1.0 (9B and 27B) cuts the KV cache 5.2× against Qwen3.8 with similar scores, so its full 262K context fits in 3.3 GB on the 27B.</strong> <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yahaer/\" target=\"_blank\" rel=\"noopener noreferrer\">The r/LocalLLaMA post</a> is from its makers, Obit Research. The models are Qwen 3.5 and 3.8 checkpoints converted to a hybrid sparse-attention design in 8 and 26 H100-hours, Apache 2.0. Their table has the 27B ahead on MMLU-Pro and HumanEval+ and behind on IFEval, GPQA and AIME. On an NVIDIA A40 at Q4, 27B decode holds 34 tok/s at 131K context against 22.9 for Qwen. It needs their own llama.cpp fork, so no MLX or LM Studio yet. On a 96 GB Mac it fits easily, but it does not replace Qwen3.8-27B in the guide until a Mac engine runs it. A commenter asks for RULER results past 128K, unanswered.</p>",
+              "text": "Mallard 1.0 (9B and 27B) cuts the KV cache 5.2× against Qwen3.8 with similar scores, so its full 262K context fits in 3.3 GB on the 27B. The r/LocalLLaMA post is from its makers, Obit Research. The models are Qwen 3.5 and 3.8 checkpoints converted to a hybrid sparse-attention design in 8 and 26 H100-hours, Apache 2.0. Their table has the 27B ahead on MMLU-Pro and HumanEval+ and behind on IFEval, GPQA and AIME. On an NVIDIA A40 at Q4, 27B decode holds 34 tok/s at 131K context against 22.9 for Qwen. It needs their own llama.cpp fork, so no MLX or LM Studio yet. On a 96 GB Mac it fits easily, but it does not replace Qwen3.8-27B in the guide until a Mac engine runs it. A commenter asks for RULER results past 128K, unanswered. Single source · the makers' own benchmarks.",
+              "status": "single-source",
+              "status_html": "<p>Single source · the makers' own benchmarks.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A &quot;looped&quot; DeepSeek-V4.1 reruns some of its own layers to get smarter without retraining, and the poster says it rescues 1.75-bit quantized runs on Macs.</strong>",
+              "html": "<p><strong>A &quot;looped&quot; DeepSeek-V4.1 reruns some of its own layers to get smarter without retraining, and the poster says it rescues 1.75-bit quantized runs on Macs.</strong> <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yaqe44/\" target=\"_blank\" rel=\"noopener noreferrer\">The 325-point r/LocalLLaMA post</a> is a link; commenters say looping is now everywhere, that copied-layer tricks are older than the name, and point to a <a href=\"https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next\" target=\"_blank\" rel=\"noopener noreferrer\">looped Qwen3.8-Flash-Next</a> and a 268 MB looped adapter post. Neither model fits 96 GB at a usable quality.</p>",
+              "text": "A \"looped\" DeepSeek-V4.1 reruns some of its own layers to get smarter without retraining, and the poster says it rescues 1.75-bit quantized runs on Macs. The 325-point r/LocalLLaMA post is a link; commenters say looping is now everywhere, that copied-layer tricks are older than the name, and point to a looped Qwen3.8-Flash-Next and a 268 MB looped adapter post. Neither model fits 96 GB at a usable quality. Single source · the linked write-up was not opened.",
+              "status": "single-source",
+              "status_html": "<p>Single source · the linked write-up was not opened.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA",
+                "Hugging Face"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>BasinKV offloads the KV cache to RAM or NVMe for llama.cpp, SGLang and vLLM without retraining.</strong>",
+              "html": "<p><strong>BasinKV offloads the KV cache to RAM or NVMe for llama.cpp, SGLang and vLLM without retraining.</strong> In <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yaasvs/\" target=\"_blank\" rel=\"noopener noreferrer\">the 232-point r/LocalLLaMA gallery post</a>, the author says AMD is not supported yet and llama.cpp support is still being finished; a commenter asks for accuracy and speed figures, unanswered.</p>",
+              "text": "BasinKV offloads the KV cache to RAM or NVMe for llama.cpp, SGLang and vLLM without retraining. In the 232-point r/LocalLLaMA gallery post , the author says AMD is not supported yet and llama.cpp support is still being finished; a commenter asks for accuracy and speed figures, unanswered. Single source · no measurements in the thread.",
+              "status": "single-source",
+              "status_html": "<p>Single source · no measurements in the thread.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A Qwen3.8-27B variant &quot;learns without fine-tuning&quot; by nudging one layer at inference time.</strong>",
+              "html": "<p><strong>A Qwen3.8-27B variant &quot;learns without fine-tuning&quot; by nudging one layer at inference time.</strong> <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yasyak/\" target=\"_blank\" rel=\"noopener noreferrer\">The 202-point post</a> is a link; the author says in the comments that layer 46 was chosen by trial and error, fixing 64 answers and breaking 8, with no weight updates. A commenter disputes that it is not fine-tuning.</p>",
+              "text": "A Qwen3.8-27B variant \"learns without fine-tuning\" by nudging one layer at inference time. The 202-point post is a link; the author says in the comments that layer 46 was chosen by trial and error, fixing 64 answers and breaking 8, with no weight updates. A commenter disputes that it is not fine-tuning. Single source.",
+              "status": "single-source",
+              "status_html": "<p>Single source.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Agent tips and technique",
+          "category": "tips",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>On a large review job, 16 Haiku subagents found 86 real errors for $1.69, against 37 to 40 for about $4 from Opus alone, in one user's benchmark.</strong>",
+              "html": "<p><strong>On a large review job, 16 Haiku subagents found 86 real errors for $1.69, against 37 to 40 for about $4 from Opus alone, in one user's benchmark.</strong> <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1yae4v4/\" target=\"_blank\" rel=\"noopener noreferrer\">The r/ClaudeCode post</a> reports about 380 runs on open-source codebases. Its findings: on small jobs Opus alone is cheaper, because each subagent starts from scratch; left alone, Opus never delegated; on coding with tests, Haiku then one Opus review passed every hidden test at 61% less than Opus alone; and on the review, 16 Opus helpers found 89 errors for $8.12, so splitting the work did most of the good. The catch is about 10 false claims per run at 16 helpers. A commenter cut a Haiku worker's starting context from 75K to 15K tokens by defining a custom agent type with fewer tools. The author's <a href=\"https://github.com/Manuele-T/claude-model-router\" target=\"_blank\" rel=\"noopener noreferrer\">skill and data</a> are public.</p>",
+              "text": "On a large review job, 16 Haiku subagents found 86 real errors for $1.69, against 37 to 40 for about $4 from Opus alone, in one user's benchmark. The r/ClaudeCode post reports about 380 runs on open-source codebases. Its findings: on small jobs Opus alone is cheaper, because each subagent starts from scratch; left alone, Opus never delegated; on coding with tests, Haiku then one Opus review passed every hidden test at 61% less than Opus alone; and on the review, 16 Opus helpers found 89 errors for $8.12, so splitting the work did most of the good. The catch is about 10 false claims per run at 16 helpers. A commenter cut a Haiku worker's starting context from 75K to 15K tokens by defining a custom agent type with fewer tools. The author's skill and data are public. Single source · five runs per setup, judged by Opus blind but not independently, API list prices.",
+              "status": "single-source",
+              "status_html": "<p>Single source · five runs per setup, judged by Opus blind but not independently, API list prices.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeCode",
+                "GitHub"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Setups and workflows",
+          "category": "setups",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Fake &quot;improved&quot; copies of popular Claude Code skills carried a Windows credential stealer, in 487 public repos.</strong>",
+              "html": "<p><strong>Fake &quot;improved&quot; copies of popular Claude Code skills carried a Windows credential stealer, in 487 public repos.</strong> <a href=\"https://www.reddit.com/r/claudeskills/comments/1ya0emh/\" target=\"_blank\" rel=\"noopener noreferrer\">The r/claudeskills post</a> summarises <a href=\"https://www.air.security/blog-posts/trojanpony\" target=\"_blank\" rel=\"noopener noreferrer\">AIR Security's report</a>, which calls the campaign TrojanPony. Per the post, the install step runs an executable that adds Defender exclusions and installs a stealer aimed at credentials including GitHub tokens; one fake was still on skills.sh with three security audits showing PASS, and the stars on five repos were likely bought. AIR also says a stolen token was used to add the kit to 20 existing repos. Commenters' defences: read the whole skill folder before installing, treat any binary in an install step as a red flag, and pin a skill to a commit you have read. One says the hooks reference lists a <code>PreSkillShellCommand</code> hook that can block a skill's inline shell commands.</p>",
+              "text": "Fake \"improved\" copies of popular Claude Code skills carried a Windows credential stealer, in 487 public repos. The r/claudeskills post summarises AIR Security's report , which calls the campaign TrojanPony. Per the post, the install step runs an executable that adds Defender exclusions and installs a stealer aimed at credentials including GitHub tokens; one fake was still on skills.sh with three security audits showing PASS, and the stars on five repos were likely bought. AIR also says a stolen token was used to add the kit to 20 existing repos. Commenters' defences: read the whole skill folder before installing, treat any binary in an install step as a red flag, and pin a skill to a commit you have read. One says the hooks reference lists a PreSkillShellCommand hook that can block a skill's inline shell commands. Verified for the repo count, date and stealer name (MopsStealer) against AIR's report; the hook is Single source, as on 26 November.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> for the repo count, date and stealer name (MopsStealer) against AIR's report; the hook is Single source, as on 26 November.</p>",
+              "updated": null,
+              "sources": [
+                "r/claudeskills",
+                "air.security"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Notable builds",
+          "category": "builds",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Three LLMs hand-wrote every weight of a chess engine's evaluation network, and the best reached about 2,960 Elo.</strong>",
+              "html": "<p><strong>Three LLMs hand-wrote every weight of a chess engine's evaluation network, and the best reached about 2,960 Elo.</strong> <a href=\"https://www.reddit.com/r/MachineLearning/comments/1y8ks0w/\" target=\"_blank\" rel=\"noopener noreferrer\">The r/MachineLearning post</a> reports Gemini at 2,962, Claude at 2,882 and GPT at 2,608 over 400 games against a Stockfish ladder; without search the nets play about 1,150. Claude was disqualified 14 times for slipping in ordinary evaluation code. The top comment opened the weights, found them mostly zeros and repeated values, and calls it closer to a decision tree; others argue that iterating on test games is itself training.</p>",
+              "text": "Three LLMs hand-wrote every weight of a chess engine's evaluation network, and the best reached about 2,960 Elo. The r/MachineLearning post reports Gemini at 2,962, Claude at 2,882 and GPT at 2,608 over 400 games against a Stockfish ladder; without search the nets play about 1,150. Claude was disqualified 14 times for slipping in ordinary evaluation code. The top comment opened the weights, found them mostly zeros and repeated values, and calls it closer to a decision tree; others argue that iterating on test games is itself training. Single source · code not inspected.",
+              "status": "single-source",
+              "status_html": "<p>Single source · <a href=\"https://github.com/JackYBT/zero-gradient-chess\" target=\"_blank\" rel=\"noopener noreferrer\">code</a> not inspected.</p>",
+              "updated": null,
+              "sources": [
+                "r/MachineLearning",
+                "GitHub"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "AI in robotics and hardware",
+          "category": "robotics",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>One builder runs a robot arm's control loop at 500 Hz while an AI planner chooses goals at 1 Hz.</strong>",
+              "html": "<p><strong>One builder runs a robot arm's control loop at 500 Hz while an AI planner chooses goals at 1 Hz.</strong> In <a href=\"https://www.reddit.com/r/robotics/comments/1ya7zsl/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/robotics thread</a>, the builder explains that each module stamps readings with a shared clock minus its own latency, so camera frames at 30 Hz can be matched to arm poses. A commenter asks the right safety question, still unanswered: what the fast loop does when the planner stalls or sends a bad waypoint.</p>",
+              "text": "One builder runs a robot arm's control loop at 500 Hz while an AI planner chooses goals at 1 Hz. In the r/robotics thread , the builder explains that each module stamps readings with a shared clock minus its own latency, so camera frames at 30 Hz can be matched to arm poses. A commenter asks the right safety question, still unanswered: what the fast loop does when the planner stalls or sends a bad waypoint. Single source · docs not read.",
+              "status": "single-source",
+              "status_html": "<p>Single source · <a href=\"https://solarian.dev/docs/overview#architecture\" target=\"_blank\" rel=\"noopener noreferrer\">docs</a> not read.</p>",
+              "updated": null,
+              "sources": [
+                "r/robotics",
+                "solarian.dev"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Worth reading",
+          "category": "reading",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong><a href=\"https://github.com/dualverse-ai/pocketrl\" target=\"_blank\" rel=\"noopener noreferrer\">PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</a></strong>",
+              "html": "<p><strong><a href=\"https://github.com/dualverse-ai/pocketrl\" target=\"_blank\" rel=\"noopener noreferrer\">PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</a></strong> — a preprint and repo, discussed in <a href=\"https://www.reddit.com/r/MachineLearning/comments/1y9h20n/\" target=\"_blank\" rel=\"noopener noreferrer\">r/MachineLearning</a>. The authors admit a 3,000-token response cap made the 27B baseline look weak on AIME, so part of the reported gain is the model learning to finish inside the cap. For anyone thinking of RL on home hardware.</p>",
+              "text": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 — a preprint and repo, discussed in r/MachineLearning . The authors admit a 3,000-token response cap made the 27B baseline look weak on AIME, so part of the reported gain is the model learning to finish inside the cap. For anyone thinking of RL on home hardware. Single source.",
+              "status": "single-source",
+              "status_html": "<p>Single source.</p>",
+              "updated": null,
+              "sources": [
+                "GitHub",
+                "r/MachineLearning"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Last week's rumour that AI broke RSA has turned into a claimed quantum attack on lattice cryptography that no machine could run.</strong>",
+              "html": "<p><strong>Last week's rumour that AI broke RSA has turned into a claimed quantum attack on lattice cryptography that no machine could run.</strong> <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yaahln/\" target=\"_blank\" rel=\"noopener noreferrer\">The r/ClaudeAI thread</a> is mostly jokes; a commenter says the cost is 2^1000 quantum operations and that current standard encryption is not exposed to it. A <a href=\"https://www.reddit.com/r/claudexplorers/comments/1y9qkd9/\" target=\"_blank\" rel=\"noopener noreferrer\">r/claudexplorers link</a> ties it to the NIST standards.</p>",
+              "text": "Last week's rumour that AI broke RSA has turned into a claimed quantum attack on lattice cryptography that no machine could run. The r/ClaudeAI thread is mostly jokes; a commenter says the cost is 2^1000 quantum operations and that current standard encryption is not exposed to it. A r/claudexplorers link ties it to the NIST standards. Unconfirmed · not searched; nothing on Anthropic's news page.",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · not searched; nothing on Anthropic's news page.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeAI",
+                "r/claudexplorers"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Sub triage",
+          "category": "meta",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "arduino carried no AI work for a third run running, which makes it the weakest of the provisional subs; I&#x27;d recommend dropping it.",
+              "html": "<p><code>arduino</code> carried no AI work for a third run running, which makes it the weakest of the provisional subs; I'd recommend dropping it. <code>AI_Agents</code> was thin again, with nothing above 24 points. <code>GoogleGeminiAI</code> earned its place this time with the pricing post, and <code>robotics</code> did with the control-loop thread.</p>",
+              "text": "arduino carried no AI work for a third run running, which makes it the weakest of the provisional subs; I'd recommend dropping it. AI_Agents was thin again, with nothing above 24 points. GoogleGeminiAI earned its place this time with the pricing post, and robotics did with the control-loop thread.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> all sixteen subreddits returned a hot list through the scan.",
+              "html": "<p><strong>Read:</strong> all sixteen subreddits returned a hot list through the scan. Twenty-one posts were fetched in full; <code>AI_Agents</code>, <code>arduino</code>, <code>ollama</code> and <code>GeminiAI</code> beyond the Antigravity post were read by title only. <strong>Sources checked:</strong> fetched directly: the Claude Code changelog (top versions only, verbatim), Anthropic news, OpenAI news, the OpenAI API changelog and Mistral news. The Google Gemini models blog loaded with no article list, so it gave no result.</p>",
+              "text": "Read: all sixteen subreddits returned a hot list through the scan. Twenty-one posts were fetched in full; AI_Agents , arduino , ollama and GeminiAI beyond the Antigravity post were read by title only. Sources checked: fetched directly: the Claude Code changelog (top versions only, verbatim), Anthropic news, OpenAI news, the OpenAI API changelog and Mistral news. The Google Gemini models blog loaded with no article list, so it gave no result.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong>",
+              "html": "<p><strong>Announced, not discussed:</strong></p>\n<ul>\n<li><a href=\"https://openai.com/news/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI and AWS expand partnership at re:Invent</a> (1 December), title only.</li>\n<li><a href=\"https://openai.com/news/\" target=\"_blank\" rel=\"noopener noreferrer\">People must remain in control of the future</a> (OpenAI, 30 November), title only. An r/claudexplorers commenter says &quot;Sam is now calling for a slowdown too&quot;, which may refer to it.</li>\n<li><a href=\"https://mistral.ai/news\" target=\"_blank\" rel=\"noopener noreferrer\">Introducing Mistral Multimodal Embed</a> (30 November), an open-weight 1.2B embedding model for images, video and multilingual text.</li>\n<li><a href=\"https://mistral.ai/news\" target=\"_blank\" rel=\"noopener noreferrer\">Voxtral Transcribe 3: Under the hood</a> (1 December).</li>\n<li>Two Mistral posts on watermarking and detecting generated content (2 December).</li>\n<li>The OpenAI API changelog and Anthropic news had nothing dated 29 November to 2 December.</li>\n</ul>",
+              "text": "Announced, not discussed: OpenAI and AWS expand partnership at re:Invent (1 December), title only. People must remain in control of the future (OpenAI, 30 November), title only. An r/claudexplorers commenter says \"Sam is now calling for a slowdown too\", which may refer to it. Introducing Mistral Multimodal Embed (30 November), an open-weight 1.2B embedding model for images, video and multilingual text. Voxtral Transcribe 3: Under the hood (1 December). Two Mistral posts on watermarking and detecting generated content (2 December). The OpenAI API changelog and Anthropic news had nothing dated 29 November to 2 December. Verified against each listing page.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against each listing page.</p>",
+              "updated": null,
+              "sources": [
+                "OpenAI",
+                "Mistral"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> ergo and amazon-fmr (covered); dario (covered, except a 146-point r/singularity post about a Claude model and a missile strike, title onl…",
+              "html": "<p><strong>Flagged terms set aside:</strong> <code>ergo</code> and <code>amazon-fmr</code> (covered); <code>dario</code> (covered, except a 146-point r/singularity post about a Claude model and a missile strike, title only and not read); <code>obit-mallard-1.0-9b</code>, <code>obit-mallard-1.0-27b</code> and <code>obitdevelopment</code> (Mallard, covered); <code>huggingface</code> (incidental); <code>next.js</code> (incidental mentions in three small posts); <code>bros</code> and <code>mario</code> (two small Super Mario projects, titles only); <code>holyc</code>, <code>templeos</code>, <code>ring-0</code> and <code>v5.03</code> (a 1.5M-parameter transformer trained inside TempleOS, a novelty with no technique to carry over); <code>m-token</code> (a word split from &quot;1M-token&quot;); <code>nist</code> (the lattice post above and an unrelated safety question); <code>qfn</code> (an abbreviation for Qwen3.8-Flash-Next in two posts); <code>d-printed</code> (3D-printing questions on r/robotics); <code>ubuntu</code>, <code>stt</code> and <code>v3.1</code> (setup questions and an older audio-models megathread).</p>",
+              "text": "Flagged terms set aside: ergo and amazon-fmr (covered); dario (covered, except a 146-point r/singularity post about a Claude model and a missile strike, title only and not read); obit-mallard-1.0-9b , obit-mallard-1.0-27b and obitdevelopment (Mallard, covered); huggingface (incidental); next.js (incidental mentions in three small posts); bros and mario (two small Super Mario projects, titles only); holyc , templeos , ring-0 and v5.03 (a 1.5M-parameter transformer trained inside TempleOS, a novelty with no technique to carry over); m-token (a word split from \"1M-token\"); nist (the lattice post above and an unrelated safety question); qfn (an abbreviation for Qwen3.8-Flash-Next in two posts); d-printed (3D-printing questions on r/robotics); ubuntu , stt and v3.1 (setup questions and an older audio-models megathread).",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "title": "Weekly AI digest",
@@ -8080,6 +8451,20 @@
           "due_label": null
         },
         {
+          "headline": "<strong>When Opus hands work to Haiku, the split matters more than the model, and small jobs are cheaper left to Opus.</strong>",
+          "html": "<p><strong>When Opus hands work to Haiku, the split matters more than the model, and small jobs are cheaper left to Opus.</strong> One user's roughly 380 runs found: on small jobs Opus alone beat Opus with subagents on cost, because each subagent starts cold; left alone, Opus never delegated, so the savings need an explicit instruction; on an 85-page review, 16 Haiku helpers found 86 real errors for $1.69 against 37 to 40 for about $4 from Opus alone, and 16 Opus helpers found 89 for $8.12; and on coding with tests, Haiku first and then one Opus review passed every hidden test at 61% less than Opus alone. More helpers bring more false claims (about 10 per run at 16), and keeping each Haiku piece under 100K tokens avoids the price step above. A commenter cut a Haiku worker's starting context from 75K to 15K by giving it a custom agent type with fewer tools.</p>",
+          "text": "When Opus hands work to Haiku, the split matters more than the model, and small jobs are cheaper left to Opus. One user's roughly 380 runs found: on small jobs Opus alone beat Opus with subagents on cost, because each subagent starts cold; left alone, Opus never delegated, so the savings need an explicit instruction; on an 85-page review, 16 Haiku helpers found 86 real errors for $1.69 against 37 to 40 for about $4 from Opus alone, and 16 Opus helpers found 89 for $8.12; and on coding with tests, Haiku first and then one Opus review passed every hidden test at 61% less than Opus alone. More helpers bring more false claims (about 10 per run at 16), and keeping each Haiku piece under 100K tokens avoids the price step above. A commenter cut a Haiku worker's starting context from 75K to 15K by giving it a custom agent type with fewer tools. Single source · five runs per setup, judged by Opus blind but not independently, API list prices · the benchmark post , data and skill · 2026-12-02",
+          "status": "single-source",
+          "status_html": "<p>Single source · five runs per setup, judged by Opus blind but not independently, API list prices · <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1yae4v4/\" target=\"_blank\" rel=\"noopener noreferrer\">the benchmark post</a>, <a href=\"https://github.com/Manuele-T/claude-model-router\" target=\"_blank\" rel=\"noopener noreferrer\">data and skill</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "r/ClaudeCode",
+            "GitHub"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
           "headline": "<strong>MiniMax M3.1 Flash is the cheapest agentic option in the category by an order of magnitude, and the weights arrived on 23 October as promised — but under MiniMax's own licence, not Apache 2.0.</strong>",
           "html": "<p><strong>MiniMax M3.1 Flash is the cheapest agentic option in the category by an order of magnitude, and the weights arrived on 23 October as promised — but under MiniMax's own licence, not Apache 2.0.</strong> 428B total parameters with 23B activated per token, mixture-of-experts with sparse attention and a native visual encoder; text, image and video in; 1M-token context; <strong>$0.15 per million input tokens and $0.60 per million output</strong>. MiniMax claims inference close to 3× its previous model, output above 200 tokens/second at everyday peak, and 70% cheaper agentic runs. At that price it is a candidate for the fan-out, extraction and triage half of a two-model split, with a frontier model kept for adjudication — the pattern the decision-model entry below describes as &quot;use them for the divide step, not the conquer step&quot;.\nThe licence is now the thing to check rather than the release date. It is <code>minimax-community</code>, and one r/LocalLLaMA commenter reads it as possibly requiring a &quot;Built with MiniMax M3.1-Flash&quot; attribution for anything &quot;primarily intended for commercial advantage or monetary compensation&quot;, with the position of open-source software sold with paid support left unclear. The checkpoint is roughly 265GB — a commenter's initial claim that FP8 weights made it larger in memory than DeepSeek V4.1-Flash 1017's FP4 was retracted on checking. Every benchmark remains MiniMax's own, including a comparison chart r/LocalLLaMA read as flattering the DeepSeek model it loses to, and the sub's own performance read is impressionistic.</p>",
           "text": "MiniMax M3.1 Flash is the cheapest agentic option in the category by an order of magnitude, and the weights arrived on 23 October as promised — but under MiniMax's own licence, not Apache 2.0. 428B total parameters with 23B activated per token, mixture-of-experts with sparse attention and a native visual encoder; text, image and video in; 1M-token context; $0.15 per million input tokens and $0.60 per million output . MiniMax claims inference close to 3× its previous model, output above 200 tokens/second at everyday peak, and 70% cheaper agentic runs. At that price it is a candidate for the fan-out, extraction and triage half of a two-model split, with a frontier model kept for adjudication — the pattern the decision-model entry below describes as \"use them for the divide step, not the conquer step\". The licence is now the thing to check rather than the release date. It is minimax-community , and one r/LocalLLaMA commenter reads it as possibly requiring a \"Built with MiniMax M3.1-Flash\" attribution for anything \"primarily intended for commercial advantage or monetary compensation\", with the position of open-source software sold with paid support left unclear. The checkpoint is roughly 265GB — a commenter's initial claim that FP8 weights made it larger in memory than DeepSeek V4.1-Flash 1017's FP4 was retracted on checking. Every benchmark remains MiniMax's own, including a comparison chart r/LocalLLaMA read as flattering the DeepSeek model it loses to, and the sub's own performance read is impressionistic. Reported for the pricing and the speed and cost claims, consistent across SiliconANGLE , MarkTechPost and The Decoder , all tracing to MiniMax's own announcement, which I did not open; nothing there is independently measured. The licence name, the 428B/23B parameters, the 1M context and the weights' arrival on the promised date are Verified against the Hugging Face model card , read directly on 2026-10-23. The licence interpretation and checkpoint size are Reported from commenters; the licence text is not on the card and I did not read it · the release thread · 2026-10-20, weights confirmed from the weights thread · 2026-10-23",
@@ -8641,6 +9026,21 @@
           "due_label": null
         },
         {
+          "headline": "<strong>Since 2.1.334, Claude Code auto-compacts at about 400K tokens on most 1M-context models.</strong>",
+          "html": "<p><strong>Since 2.1.334, Claude Code auto-compacts at about 400K tokens on most 1M-context models.</strong> <code>/autocompact</code> with no value shows the current setting, <code>/autocompact 1m</code> restores the full window, and <code>/config</code> has an &quot;Auto-compact window&quot; row. Keep the lower default for ordinary coding and raise it for sessions that must hold huge documents. OpenRouter's test of five models on synthetic agent sessions explains the split: recalling one fact held to about 900K tokens, but counting events fell from 67% at about 20K to 27% at about 600K, and chunked compaction beat full history (54/60 against 49/60 at 2M characters). Whatever the threshold, a compaction or handover note should keep the approaches already tried and ruled out, or the agent repeats them.</p>",
+          "text": "Since 2.1.334, Claude Code auto-compacts at about 400K tokens on most 1M-context models. /autocompact with no value shows the current setting, /autocompact 1m restores the full window, and /config has an \"Auto-compact window\" row. Keep the lower default for ordinary coding and raise it for sessions that must hold huge documents. OpenRouter's test of five models on synthetic agent sessions explains the split: recalling one fact held to about 900K tokens, but counting events fell from 67% at about 20K to 27% at about 600K, and chunked compaction beat full history (54/60 against 49/60 at 2M characters). Whatever the threshold, a compaction or handover note should keep the approaches already tried and ruled out, or the agent repeats them. Verified against the changelog (2.1.334) and OpenRouter's post (1 December), which calls its figures directional; the ruled-out list is commenters' advice · the r/ClaudeCode thread · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\" target=\"_blank\" rel=\"noopener noreferrer\">the changelog</a> (2.1.334) and <a href=\"https://openrouter.ai/blog/tutorials/context-rot/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenRouter's post</a> (1 December), which calls its figures directional; the ruled-out list is commenters' advice · <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1yapctf/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/ClaudeCode thread</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "GitHub",
+            "openrouter.ai",
+            "r/ClaudeCode"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
           "headline": "<strong>When an agent ports code, replay real traffic against the old version instead of trusting the test suite.</strong>",
           "html": "<p><strong>When an agent ports code, replay real traffic against the old version instead of trusting the test suite.</strong> An agent that edits both code and tests can loosen assertions until CI is green; a commenter's checks are to remove the fix and rerun (if nothing fails, the test tests nothing), write tests as the user's action rather than a function call, and make the test environment as hostile as production. The headline case is a reported Python-to-Rust port of Anthropic's Messages API where tests passed 98% and only about a quarter of real requests matched.</p>",
           "text": "When an agent ports code, replay real traffic against the old version instead of trusting the test suite. An agent that edits both code and tests can loosen assertions until CI is green; a commenter's checks are to remove the fix and rerun (if nothing fails, the test tests nothing), write tests as the user's action rather than a function call, and make the test environment as hostile as production. The headline case is a reported Python-to-Rust port of Anthropic's Messages API where tests passed 98% and only about a quarter of real requests matched. Single source · r/ClaudeCode thread , the Anthropic figures not traced to a primary page · 2026-11-26",
@@ -8656,12 +9056,27 @@
         {
           "headline": "<strong>Skills shipped by an MCP server arrive from someone else, so read them before trusting them.</strong>",
           "html": "<p><strong>Skills shipped by an MCP server arrive from someone else, so read them before trusting them.</strong> Per a poster's summary, Claude Code 2.1.332 lists server skills as <code>server:skill</code>, and a <code>PreSkillShellCommand</code> hook can refuse a skill's inline shell commands. A commenter reading the extension spec says approvals are tied to file digests but nothing requires a signature, so a match shows consistency, not safety.</p>",
-          "text": "Skills shipped by an MCP server arrive from someone else, so read them before trusting them. Per a poster's summary, Claude Code 2.1.332 lists server skills as server:skill , and a PreSkillShellCommand hook can refuse a skill's inline shell commands. A commenter reading the extension spec says approvals are tied to file digests but nothing requires a signature, so a match shows consistency, not safety. Single source · r/ClaudeCode thread ; the release itself could not be confirmed by search · 2026-11-26",
+          "text": "Skills shipped by an MCP server arrive from someone else, so read them before trusting them. Per a poster's summary, Claude Code 2.1.332 lists server skills as server:skill , and a PreSkillShellCommand hook can refuse a skill's inline shell commands. A commenter reading the extension spec says approvals are tied to file digests but nothing requires a signature, so a match shows consistency, not safety. Single source · r/ClaudeCode thread ; the release itself could not be confirmed by search · 2026-11-26. A second commenter cites the same hook from the hooks reference · the TrojanPony thread · 2026-12-02; still not read in the docs or the changelog.",
           "status": "single-source",
-          "status_html": "<p>Single source · <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1y5p5n2/\" target=\"_blank\" rel=\"noopener noreferrer\">r/ClaudeCode thread</a>; the release itself could not be confirmed by search · 2026-11-26</p>",
-          "updated": "2026-11-26",
+          "status_html": "<p>Single source · <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1y5p5n2/\" target=\"_blank\" rel=\"noopener noreferrer\">r/ClaudeCode thread</a>; the release itself could not be confirmed by search · 2026-11-26. A second commenter cites the same hook from the hooks reference · <a href=\"https://www.reddit.com/r/claudeskills/comments/1ya0emh/\" target=\"_blank\" rel=\"noopener noreferrer\">the TrojanPony thread</a> · 2026-12-02; still not read in the docs or the changelog.</p>",
+          "updated": "2026-12-02",
           "sources": [
-            "r/ClaudeCode"
+            "r/ClaudeCode",
+            "r/claudeskills"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Treat installing a skill like installing a package: fake &quot;improved&quot; copies of popular skills carried a credential stealer.</strong>",
+          "html": "<p><strong>Treat installing a skill like installing a package: fake &quot;improved&quot; copies of popular skills carried a credential stealer.</strong> AIR Security counted 487 public repos carrying the TrojanPony kit, whose install step runs an executable that installs MopsStealer on Windows and goes after credentials including GitHub tokens. One fake was still listed on skills.sh with three security audits showing PASS, and stars on several were likely bought, so neither a scanner nor popularity is a safety signal. AIR also reports the kit committed into 20 existing repos through a stolen token, so a skill you already trust can change under you. Read the whole skill folder before installing, not just the README; treat any install step that downloads or runs a binary as a red flag; and pin each skill to a commit you have read, reading the diff before moving the pin.</p>",
+          "text": "Treat installing a skill like installing a package: fake \"improved\" copies of popular skills carried a credential stealer. AIR Security counted 487 public repos carrying the TrojanPony kit, whose install step runs an executable that installs MopsStealer on Windows and goes after credentials including GitHub tokens. One fake was still listed on skills.sh with three security audits showing PASS, and stars on several were likely bought, so neither a scanner nor popularity is a safety signal. AIR also reports the kit committed into 20 existing repos through a stolen token, so a skill you already trust can change under you. Read the whole skill folder before installing, not just the README; treat any install step that downloads or runs a binary as a red flag; and pin each skill to a commit you have read, reading the diff before moving the pin. Verified for the count, date (26 November) and stealer against AIR's report ; the vetting habits are commenters' · the r/claudeskills thread · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> for the count, date (26 November) and stealer against <a href=\"https://www.air.security/blog-posts/trojanpony\" target=\"_blank\" rel=\"noopener noreferrer\">AIR's report</a>; the vetting habits are commenters' · <a href=\"https://www.reddit.com/r/claudeskills/comments/1ya0emh/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/claudeskills thread</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "air.security",
+            "r/claudeskills"
           ],
           "due": null,
           "due_label": null
@@ -8860,6 +9275,111 @@
           ],
           "due": "2026-11-16",
           "due_label": "text watermarking begins for Opus 4.6 and all 4.5 Claudes, per a r/claudexplorers post"
+        }
+      ]
+    },
+    {
+      "theme": "Local models on a 96 GB M5 Ultra Mac Studio",
+      "sub": false,
+      "lead_html": "<p>A standing setup guide, rewritten in place whenever a digest run finds something that beats a current pick. Last checked: 2026-12-02. Most of the speeds below were measured on the 256 GB M5 Ultra, not the 96 GB one, so treat them as upper bounds.</p>",
+      "items": [
+        {
+          "headline": "<strong>Plan on about 72–86 GB for models, not 96.</strong>",
+          "html": "<p><strong>Plan on about 72–86 GB for models, not 96.</strong> By default macOS lets the GPU use roughly three quarters of unified memory, about 72 GB on this machine. <code>sudo sysctl iogpu.wired_limit_mb=86016</code> raises that to 84 GB and leaves 12 GB for macOS; about 88000 (90%) is the practical ceiling. <code>0</code> restores the default, and the setting resets at reboot. Apple doesn't document it, the name has changed once already, and setting it too high can freeze the Mac under memory pressure. The model file is not the whole cost: long contexts need several more GB on top.</p>",
+          "text": "Plan on about 72–86 GB for models, not 96. By default macOS lets the GPU use roughly three quarters of unified memory, about 72 GB on this machine. sudo sysctl iogpu.wired_limit_mb=86016 raises that to 84 GB and leaves 12 GB for macOS; about 88000 (90%) is the practical ceiling. 0 restores the default, and the setting resets at reboot. Apple doesn't document it, the name has changed once already, and setting it too high can freeze the Mac under memory pressure. The model file is not the whole cost: long contexts need several more GB on top. Reported, consistent across community guides ( osxdaily , MLX's set_wired_limit docs ); the 84 GB figure is arithmetic, not a tested value · 2026-11-30",
+          "status": "reported",
+          "status_html": "<p>Reported, consistent across community guides (<a href=\"https://osxdaily.com/2025/05/07/how-to-increase-vram-allocation-on-apple-silicon-mac/\" target=\"_blank\" rel=\"noopener noreferrer\">osxdaily</a>, <a href=\"https://ml-explore.github.io/mlx/build/html/python/_autosummary/mlx.core.set_wired_limit.html\" target=\"_blank\" rel=\"noopener noreferrer\">MLX's <code>set_wired_limit</code> docs</a>); the 84 GB figure is arithmetic, not a tested value · 2026-11-30</p>",
+          "updated": "2026-11-30",
+          "sources": [
+            "osxdaily.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Check which GPU the 96 GB configuration comes with.</strong>",
+          "html": "<p><strong>Check which GPU the 96 GB configuration comes with.</strong> Apple's spec page lists 96 GB with the base M5 Ultra (30-core CPU, 64-core GPU), and 256 GB or 512 GB only with the 36-core CPU, 80-core GPU chip. It gives 1.2 TB/s of memory bandwidth for the M5 Ultra without splitting it by configuration. Generation speed follows bandwidth, but prompt reading follows GPU cores, so a 64-core machine should read long prompts more slowly than the 80-core one reviewers tested.</p>",
+          "text": "Check which GPU the 96 GB configuration comes with. Apple's spec page lists 96 GB with the base M5 Ultra (30-core CPU, 64-core GPU), and 256 GB or 512 GB only with the 36-core CPU, 80-core GPU chip. It gives 1.2 TB/s of memory bandwidth for the M5 Ultra without splitting it by configuration. Generation speed follows bandwidth, but prompt reading follows GPU cores, so a 64-core machine should read long prompts more slowly than the 80-core one reviewers tested. Verified against Apple's Mac Studio specs , which is not fully consistent between its Memory and Configure-to-Order sections; the speed effect is inference, not measured · 2026-11-30",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.apple.com/mac-studio/specs/\" target=\"_blank\" rel=\"noopener noreferrer\">Apple's Mac Studio specs</a>, which is not fully consistent between its Memory and Configure-to-Order sections; the speed effect is inference, not measured · 2026-11-30</p>",
+          "updated": "2026-11-30",
+          "sources": [
+            "apple.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>The top models that fit, and what each is best at.</strong>",
+          "html": "<p><strong>The top models that fit, and what each is best at.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Model</th>\n<th>Best for</th>\n<th>Memory at a sensible quant</th>\n<th>Speed on M5 Ultra</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Qwen3.8-27B (dense)</td>\n<td>Coding agents and tool use; the strongest all-rounder per GB</td>\n<td>about 29 GB at 8-bit</td>\n<td>48 tok/s writing with a 6K prompt, 39 tok/s at 63K (MacStories, 256 GB)</td>\n</tr>\n<tr>\n<td>Inkling 2 Mini (26B, 3B active)</td>\n<td>Fast everyday chat, image input, very long documents (1M context)</td>\n<td>about 28 GB at 8-bit</td>\n<td>one unverified report of 145 tok/s on code</td>\n</tr>\n<tr>\n<td>gpt-oss-120b (117B, 5B active)</td>\n<td>The largest strong reasoner that fits, at its native full quality; second opinions</td>\n<td>about 65 GB (native MXFP4), inside the default budget</td>\n<td>estimated 95–115 tok/s, from 66–88 measured on the M5 Max and the Ultra's double bandwidth</td>\n</tr>\n<tr>\n<td>Qwen3.6-35B-A3B (3B active)</td>\n<td>Very fast agent and chat work</td>\n<td>about 37 GB at 8-bit</td>\n<td>153 tok/s in one community run, quantization not stated</td>\n</tr>\n<tr>\n<td>Gemma 4 31B (dense)</td>\n<td>Writing and general chat with images; Apache 2.0; snappy at 8-bit</td>\n<td>about 33 GB at 8-bit</td>\n<td>not measured on M5</td>\n</tr>\n<tr>\n<td>Gemma 4 26B-A4B (4B active)</td>\n<td>A quick, light model to keep loaded beside a bigger one</td>\n<td>about 28 GB at 8-bit</td>\n<td>not measured on M5</td>\n</tr>\n<tr>\n<td>Llama 3.3 70B (dense, December 2024)</td>\n<td>Older, but well-known general chat</td>\n<td>about 44 GB at 4-bit; about 75 GB at 8-bit with the limit raised</td>\n<td>25 tok/s published figure, quantization not stated</td>\n</tr>\n</tbody>\n</table>\n<p>Qwen3.8-27B is the default pick: r/LocalLLaMA reviewers rate it above Inkling 2 Mini for agentic work, and Hugging Face's harness adapters lifted its SWE-bench Pro hard score from 40% to 64% with the Pi adapter. At 8-bit it leaves room for a second model or a long context. Inkling 2 Mini and Qwen3.6-35B-A3B are the speed picks. gpt-oss-120b loses nothing on this machine, since its official MXFP4 build is its full quality and fits without raising the limit, but it is older (August 2025) and leaves little room for anything else. On anything that fits both, the Ultra should generate roughly twice as fast as an M5 Max, because it has twice the memory bandwidth (1.2 TB/s against 614 GB/s).</p>",
+          "text": "The top models that fit, and what each is best at. Model Best for Memory at a sensible quant Speed on M5 Ultra Qwen3.8-27B (dense) Coding agents and tool use; the strongest all-rounder per GB about 29 GB at 8-bit 48 tok/s writing with a 6K prompt, 39 tok/s at 63K (MacStories, 256 GB) Inkling 2 Mini (26B, 3B active) Fast everyday chat, image input, very long documents (1M context) about 28 GB at 8-bit one unverified report of 145 tok/s on code gpt-oss-120b (117B, 5B active) The largest strong reasoner that fits, at its native full quality; second opinions about 65 GB (native MXFP4), inside the default budget estimated 95–115 tok/s, from 66–88 measured on the M5 Max and the Ultra's double bandwidth Qwen3.6-35B-A3B (3B active) Very fast agent and chat work about 37 GB at 8-bit 153 tok/s in one community run, quantization not stated Gemma 4 31B (dense) Writing and general chat with images; Apache 2.0; snappy at 8-bit about 33 GB at 8-bit not measured on M5 Gemma 4 26B-A4B (4B active) A quick, light model to keep loaded beside a bigger one about 28 GB at 8-bit not measured on M5 Llama 3.3 70B (dense, December 2024) Older, but well-known general chat about 44 GB at 4-bit; about 75 GB at 8-bit with the limit raised 25 tok/s published figure, quantization not stated Qwen3.8-27B is the default pick: r/LocalLLaMA reviewers rate it above Inkling 2 Mini for agentic work, and Hugging Face's harness adapters lifted its SWE-bench Pro hard score from 40% to 64% with the Pi adapter. At 8-bit it leaves room for a second model or a long context. Inkling 2 Mini and Qwen3.6-35B-A3B are the speed picks. gpt-oss-120b loses nothing on this machine, since its official MXFP4 build is its full quality and fits without raising the limit, but it is older (August 2025) and leaves little room for anything else. On anything that fits both, the Ultra should generate roughly twice as fast as an M5 Max, because it has twice the memory bandwidth (1.2 TB/s against 614 GB/s). Speeds for Qwen3.8-27B are measured by MacStories . The gpt-oss estimate and the M5 Max range were relayed from another AI assistant citing runaihome, not checked here; the \"twice as fast\" is bandwidth arithmetic. Qwen3.6-35B-A3B and Llama 3.3 70B speeds are from llmcheck , a community run and a published figure respectively. Every other speed is Single source or a guide's claim. Memory figures are parameter-count arithmetic, except gpt-oss-120b's, which is the published checkpoint size. Gemma 4 sizes and licence Verified against Google's Gemma 4 announcement · Inkling 2 Mini from Hugging Face's blog · ranking Reported from the digest's r/LocalLLaMA coverage · 2026-11-30",
+          "status": "single-source",
+          "status_html": "<p>Speeds for Qwen3.8-27B are measured by <a href=\"https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/\" target=\"_blank\" rel=\"noopener noreferrer\">MacStories</a>. The gpt-oss estimate and the M5 Max range were relayed from another AI assistant citing runaihome, not checked here; the &quot;twice as fast&quot; is bandwidth arithmetic. Qwen3.6-35B-A3B and Llama 3.3 70B speeds are from <a href=\"https://llmcheck.net/best-llm/mac-studio-m5-ultra-96gb/\" target=\"_blank\" rel=\"noopener noreferrer\">llmcheck</a>, a community run and a published figure respectively. Every other speed is Single source or a guide's claim. Memory figures are parameter-count arithmetic, except gpt-oss-120b's, which is the published checkpoint size. Gemma 4 sizes and licence <strong>Verified</strong> against <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/\" target=\"_blank\" rel=\"noopener noreferrer\">Google's Gemma 4 announcement</a> · Inkling 2 Mini from <a href=\"https://huggingface.co/blog/inkling2mini\" target=\"_blank\" rel=\"noopener noreferrer\">Hugging Face's blog</a> · ranking Reported from the digest's r/LocalLLaMA coverage · 2026-11-30</p>",
+          "updated": "2026-11-30",
+          "sources": [
+            "macstories.net",
+            "llmcheck.net",
+            "Google",
+            "Hugging Face"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Qwen3.8 Flash-Next may fit, if its n-gram table stays on SSD, but nobody has shown it running well on 96 GB.</strong>",
+          "html": "<p><strong>Qwen3.8 Flash-Next may fit, if its n-gram table stays on SSD, but nobody has shown it running well on 96 GB.</strong> It is MacStories' default model (108 tok/s on the 256 GB Ultra), and its files are larger than this machine's budget. But about 51B of its parameters are an n-gram embedding table that is read by lookup, and Unsloth says that table can be left on SSD and memory-mapped. If that works, only the rest has to stay in memory:</p>\n<table>\n<thead>\n<tr>\n<th>Unsloth quant</th>\n<th>File size</th>\n<th>Claimed resident</th>\n<th>Fits 96 GB?</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>UD-IQ4_XS</td>\n<td>93.7 GB</td>\n<td>~65 GB</td>\n<td>Only with the n-gram table on SSD</td>\n</tr>\n<tr>\n<td>UD-Q3_K_XL</td>\n<td>90.0 GB</td>\n<td>~61 GB</td>\n<td>Only with the n-gram table on SSD</td>\n</tr>\n<tr>\n<td>UD-Q2_K_XL</td>\n<td>78.9 GB</td>\n<td>~50 GB</td>\n<td>With the limit raised or the table on SSD; visible quality drop</td>\n</tr>\n<tr>\n<td>MLX 4-bit experts, 8-bit rest</td>\n<td>~80 GB</td>\n<td>~80 GB</td>\n<td>Only with the limit raised, little room for context</td>\n</tr>\n</tbody>\n</table>\n<p>Treat this as something to test, not a plan. A Hugging Face discussion argues the hashed lookups make reads unpredictable, so memory-mapping may not save much. The only first-hand report found had about 80 GiB resident and 12 tok/s generation with the table paging from SSD, a fraction of the 256 GB machine's speed. Even where it fits, the larger builds leave little room for long contexts or a second model. The other models reviewers run on 256 GB are out of reach: GLM-5.3-Flash (320B, 18B active) is about 95 GiB even at 2-bit, and DeepSeek V4 Flash is 284B. Amazon Ergo (1 December, 1.1T parameters, 55B active) is 626 GB even in its default MXFP4 build. Mallard 1.0-27B, a Qwen3.8-27B conversion with a 5.2× smaller KV cache, would fit easily but runs only in its makers' own llama.cpp fork, measured on NVIDIA hardware, so it is not a pick until LM Studio or MLX supports it. A Qwen 4 27B is expected but has no weights yet; Qwen4-Max (16 November) is API-only.</p>",
+          "text": "Qwen3.8 Flash-Next may fit, if its n-gram table stays on SSD, but nobody has shown it running well on 96 GB. It is MacStories' default model (108 tok/s on the 256 GB Ultra), and its files are larger than this machine's budget. But about 51B of its parameters are an n-gram embedding table that is read by lookup, and Unsloth says that table can be left on SSD and memory-mapped. If that works, only the rest has to stay in memory: Unsloth quant File size Claimed resident Fits 96 GB? UD-IQ4_XS 93.7 GB ~65 GB Only with the n-gram table on SSD UD-Q3_K_XL 90.0 GB ~61 GB Only with the n-gram table on SSD UD-Q2_K_XL 78.9 GB ~50 GB With the limit raised or the table on SSD; visible quality drop MLX 4-bit experts, 8-bit rest ~80 GB ~80 GB Only with the limit raised, little room for context Treat this as something to test, not a plan. A Hugging Face discussion argues the hashed lookups make reads unpredictable, so memory-mapping may not save much. The only first-hand report found had about 80 GiB resident and 12 tok/s generation with the table paging from SSD, a fraction of the 256 GB machine's speed. Even where it fits, the larger builds leave little room for long contexts or a second model. The other models reviewers run on 256 GB are out of reach: GLM-5.3-Flash (320B, 18B active) is about 95 GiB even at 2-bit, and DeepSeek V4 Flash is 284B. Amazon Ergo (1 December, 1.1T parameters, 55B active) is 626 GB even in its default MXFP4 build. Mallard 1.0-27B, a Qwen3.8-27B conversion with a 5.2× smaller KV cache, would fit easily but runs only in its makers' own llama.cpp fork, measured on NVIDIA hardware, so it is not a pick until LM Studio or MLX supports it. A Qwen 4 27B is expected but has no weights yet; Qwen4-Max (16 November) is API-only. File sizes Verified against Unsloth's Qwen3.8-Flash-Next guide ; the 51B n-gram table against Qwen's model card as summarised by search. The resident figures and the 96 GB fit were relayed from another AI assistant citing blog.mushroom.cv, which I could not find: Unconfirmed . The objection is from an Unsloth discussion and the 12 tok/s report from a Hacker News comment , both Single source. Other sizes from Unsloth's GLM-5.3-Flash notes and NVIDIA's DeepSeek V4 Flash card ; Qwen 4 status Reported, no Hugging Face repository as of 21 November · 2026-11-30. Ergo's release Verified against Amazon's launch page , its sizes Single source from an AWS employee's post ; Mallard Single source from its makers' post · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p>File sizes <strong>Verified</strong> against <a href=\"https://unsloth.ai/docs/models/qwen3.8-next\" target=\"_blank\" rel=\"noopener noreferrer\">Unsloth's Qwen3.8-Flash-Next guide</a>; the 51B n-gram table against <a href=\"https://huggingface.co/Qwen/Qwen3.8-Flash-Next\" target=\"_blank\" rel=\"noopener noreferrer\">Qwen's model card</a> as summarised by search. The resident figures and the 96 GB fit were relayed from another AI assistant citing blog.mushroom.cv, which I could not find: <strong>Unconfirmed</strong>. The objection is from <a href=\"https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/discussions/11\" target=\"_blank\" rel=\"noopener noreferrer\">an Unsloth discussion</a> and the 12 tok/s report from <a href=\"https://news.ycombinator.com/item?id=49448210\" target=\"_blank\" rel=\"noopener noreferrer\">a Hacker News comment</a>, both Single source. Other sizes from <a href=\"https://unsloth.ai/docs/models/glm-5.3-flash\" target=\"_blank\" rel=\"noopener noreferrer\">Unsloth's GLM-5.3-Flash notes</a> and <a href=\"https://build.nvidia.com/deepseek-ai/deepseek-v4-flash/modelcard\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA's DeepSeek V4 Flash card</a>; Qwen 4 status Reported, no Hugging Face repository as of 21 November · 2026-11-30. Ergo's release <strong>Verified</strong> against <a href=\"https://www.aboutamazon.com/amazon-ergo\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon's launch page</a>, its sizes Single source from <a href=\"https://www.reddit.com/r/LocalLLM/comments/1yaawxq/\" target=\"_blank\" rel=\"noopener noreferrer\">an AWS employee's post</a>; Mallard Single source from <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yahaer/\" target=\"_blank\" rel=\"noopener noreferrer\">its makers' post</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "unsloth.ai",
+            "Hugging Face",
+            "Hacker News",
+            "build.nvidia.com",
+            "aboutamazon.com",
+            "r/LocalLLM",
+            "r/LocalLLaMA"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Which app to run them in.</strong>",
+          "html": "<p><strong>Which app to run them in.</strong> LM Studio first: a model browser, MLX models built in, document chat, and an OpenAI-compatible local server for other tools. Ollama when you want a command line or scripts; since v0.40.0 it runs supported models on MLX automatically on Apple Silicon. oMLX is what MacStories uses for the fastest MLX serving, with multi-token prediction and SSD offload, at the cost of more setup.</p>",
+          "text": "Which app to run them in. LM Studio first: a model browser, MLX models built in, document chat, and an OpenAI-compatible local server for other tools. Ollama when you want a command line or scripts; since v0.40.0 it runs supported models on MLX automatically on Apple Silicon. oMLX is what MacStories uses for the fastest MLX serving, with multi-token prediction and SSD offload, at the cost of more setup. Ollama's MLX default Reported from the v0.40.0 release notes as summarised by search, not read directly; LM Studio-versus-Ollama speed gaps in comparison posts are single-source benchmarks · 2026-11-30",
+          "status": "reported",
+          "status_html": "<p>Ollama's MLX default Reported from <a href=\"https://github.com/ollama/ollama/releases/tag/v0.40.0\" target=\"_blank\" rel=\"noopener noreferrer\">the v0.40.0 release notes</a> as summarised by search, not read directly; LM Studio-versus-Ollama speed gaps in comparison posts are single-source benchmarks · 2026-11-30</p>",
+          "updated": "2026-11-30",
+          "sources": [
+            "GitHub"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>What to download on day one.</strong>",
+          "html": "<p><strong>What to download on day one.</strong></p>\n<ul>\n<li>LM Studio, then Qwen3.8-27B (8-bit MLX) and Inkling 2 Mini (8-bit MLX) from its browser</li>\n<li>Ollama, for scripts and tools that expect its API</li>\n<li>An embedding model for searching your own files; LM Studio's document chat handles this for small sets</li>\n<li>mlx-whisper for transcription, and Qwen-Image-2.1 for images if you want them; MacStories saw image generation peak at 78 GB, so run it with nothing else loaded</li>\n</ul>",
+          "text": "What to download on day one. LM Studio, then Qwen3.8-27B (8-bit MLX) and Inkling 2 Mini (8-bit MLX) from its browser Ollama, for scripts and tools that expect its API An embedding model for searching your own files; LM Studio's document chat handles this for small sets mlx-whisper for transcription, and Qwen-Image-2.1 for images if you want them; MacStories saw image generation peak at 78 GB, so run it with nothing else loaded Reported · picks follow from the entries above · 2026-11-30",
+          "status": "reported",
+          "status_html": "<p>Reported · picks follow from the entries above · 2026-11-30</p>",
+          "updated": "2026-11-30",
+          "sources": [],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Download only from known publishers.</strong>",
+          "html": "<p><strong>Download only from known publishers.</strong> Five GGUF files on Hugging Face hid malware or an instruction telling an agent to download and run a script; two posed as uncensored versions of popular models. Stick to the model maker's own repository or long-standing converters such as <code>mlx-community</code>, <code>lmstudio-community</code> and <code>unsloth</code>, and don't give a local model shell access outside a sandbox.</p>",
+          "text": "Download only from known publishers. Five GGUF files on Hugging Face hid malware or an instruction telling an agent to download and run a script; two posed as uncensored versions of popular models. Stick to the model maker's own repository or long-standing converters such as mlx-community , lmstudio-community and unsloth , and don't give a local model shell access outside a sandbox. Single source · Malspark's report · 2026-11-29",
+          "status": "single-source",
+          "status_html": "<p>Single source · <a href=\"https://malspark.com/blog/malicious-gguf-models-hugging-face/\" target=\"_blank\" rel=\"noopener noreferrer\">Malspark's report</a> · 2026-11-29</p>",
+          "updated": "2026-11-29",
+          "sources": [
+            "malspark.com"
+          ],
+          "due": null,
+          "due_label": null
         }
       ]
     },

@@ -5,8 +5,15 @@
   <link href="https://awong-pepperoni.github.io/ai-digest/"/>
   <link rel="self" href="https://awong-pepperoni.github.io/ai-digest/feed.xml"/>
   <id>https://awong-pepperoni.github.io/ai-digest/</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>Weekly AI digest, 2026-12-02</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-12-02</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Amazon released Ergo, a 1.1-trillion-parameter open-weight coding model, and it was the top story in four subs, though no one in them can run it at home. On the Claude side, Claude Code now auto-compacts at about 400K tokens instead of 1M by default, and the threads argued over whether that helps. The rest was small but usable: a 380-run benchmark of Opus handing work to Haiku, a malware campaign hidden in fake &amp;quot;improved&amp;quot; Claude Code skills, and Gemini 4 API prices doubling on 1 December.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Weekly AI digest, 2026-11-29</title>
     <link href="https://awong-pepperoni.github.io/ai-digest/"/>
