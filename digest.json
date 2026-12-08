@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-08",
   "meta": {
     "feed": "ai",
     "title": "AI Digest",
@@ -25,6 +25,434 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-08",
+      "title": "Weekly AI digest",
+      "intro_html": "<p>Big claims topped the hot lists. Anthropic's Levent Alpöge says he and Claude proved the abc conjecture and several other number-theory results. A MiniMax post with over 2,000 points in each of two subs promised SSDs in place of GPU memory, but its own comments say it is a KV-cache tool for servers. The one story I could check was a 5 December joint statement from Anthropic and OpenAI: unreleased models found weaknesses in widely used cryptography. Qwen4-35B-A3B's second week was about tuning it, and about whether it is as good as Alibaba says.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Anthropic and OpenAI said on 5 December that their unreleased models found weaknesses in some of the cryptography that protects internet traffic.</strong>",
+              "html": "<p><strong>Anthropic and OpenAI said on 5 December that their unreleased models found weaknesses in some of the cryptography that protects internet traffic.</strong> Both labs say they reported the findings to the US government and are moving to post-quantum cryptography sooner.</p>\n<ul>\n<li><strong>Why it matters:</strong> two frontier labs say models found flaws in deployed cryptography. That explains a week of rumours in the subs, including <a href=\"https://www.reddit.com/r/OpenAI/comments/1yf73lg/\" target=\"_blank\" rel=\"noopener noreferrer\">a 341-point r/OpenAI post</a> saying Google, OpenAI and Anthropic &quot;have frozen all cryptography research at the request of the NSA&quot;. Its top comments doubt that any pause covers non-public work, and several say Chinese labs will not stop. This is a second statement, separate from the 2 December post-quantum statement covered in the last entry.</li>\n<li><strong>What you could use it for:</strong> it is not a tool. Search summaries of the statement say the labs are bringing their own migration forward from &quot;several years out&quot; to the first half of 2027. They are also adding safeguards so their models won't help build attacks on widely used cryptography. My inference, unconfirmed: that could mean more refusals on cryptography-related code.</li>\n<li><strong>Cost and speed:</strong> no figures. Per search summaries of the statement and press coverage, the flaws are in the underlying mathematics and predate AI. They do not affect NIST's post-quantum standards and are not an immediate public threat.</li>\n<li><strong>Caveats:</strong> I did not read the statement. Its contents above come from search-result summaries of it and of coverage by <a href=\"https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a>, <a href=\"https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/\" target=\"_blank\" rel=\"noopener noreferrer\">CyberScoop</a> and <a href=\"https://aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a>. Those summaries credit the NSA request to The New York Times, which I did not read either. The summaries do not say which algorithms are affected.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.anthropic.com/news/joint-statement-cryptography\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic's statement</a>.</li>\n</ul>",
+              "text": "Anthropic and OpenAI said on 5 December that their unreleased models found weaknesses in some of the cryptography that protects internet traffic. Both labs say they reported the findings to the US government and are moving to post-quantum cryptography sooner. Why it matters: two frontier labs say models found flaws in deployed cryptography. That explains a week of rumours in the subs, including a 341-point r/OpenAI post saying Google, OpenAI and Anthropic \"have frozen all cryptography research at the request of the NSA\". Its top comments doubt that any pause covers non-public work, and several say Chinese labs will not stop. This is a second statement, separate from the 2 December post-quantum statement covered in the last entry. What you could use it for: it is not a tool. Search summaries of the statement say the labs are bringing their own migration forward from \"several years out\" to the first half of 2027. They are also adding safeguards so their models won't help build attacks on widely used cryptography. My inference, unconfirmed: that could mean more refusals on cryptography-related code. Cost and speed: no figures. Per search summaries of the statement and press coverage, the flaws are in the underlying mathematics and predate AI. They do not affect NIST's post-quantum standards and are not an immediate public threat. Caveats: I did not read the statement. Its contents above come from search-result summaries of it and of coverage by TechCrunch , CyberScoop and Al Jazeera . Those summaries credit the NSA request to The New York Times, which I did not read either. The summaries do not say which algorithms are affected. Read next: Anthropic's statement . Verified that the statement exists, by title and 5 December date, on Anthropic's news page and OpenAI's . Its contents are Reported from search summaries; the NSA request is Unconfirmed at source.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> that the statement exists, by title and 5 December date, on <a href=\"https://www.anthropic.com/news\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic's news page</a> and <a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI's</a>. Its contents are Reported from search summaries; the NSA request is Unconfirmed at source.</p>",
+              "updated": null,
+              "sources": [
+                "r/OpenAI",
+                "TechCrunch",
+                "cyberscoop.com",
+                "aljazeera.com",
+                "Anthropic",
+                "OpenAI"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Releases and changes",
+          "category": "releases",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Claude Code 2.1.339 (7 December) fixes worktrees being deleted while in use and warns that auto mode's built-in safety check is ending.</strong>",
+              "html": "<p><strong>Claude Code 2.1.339 (7 December) fixes worktrees being deleted while in use and warns that auto mode's built-in safety check is ending.</strong> The release notes list &quot;Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them&quot;. They also list a fix for recurring scheduled tasks &quot;skipping a run after a resume or restart, and firing extra times on <code>*/11</code> and <code>*/55</code> minute schedules&quot;. On auto mode, it &quot;Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it&quot;, plus a warning about hooks that edit tool input. Neither the notes nor <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1yfmzh2/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/ClaudeCode write-up</a> says when the check ends. In that thread, a commenter catches silently skipped runs by flagging any calendar day with no row in their run log.</p>",
+              "text": "Claude Code 2.1.339 (7 December) fixes worktrees being deleted while in use and warns that auto mode's built-in safety check is ending. The release notes list \"Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them\". They also list a fix for recurring scheduled tasks \"skipping a run after a resume or restart, and firing extra times on */11 and */55 minute schedules\". On auto mode, it \"Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it\", plus a warning about hooks that edit tool input. Neither the notes nor the r/ClaudeCode write-up says when the check ends. In that thread, a commenter catches silently skipped runs by flagging any calendar day with no row in their run log. Verified against the v2.1.339 release , read through a fetch agent.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.339\" target=\"_blank\" rel=\"noopener noreferrer\">the v2.1.339 release</a>, read through a fetch agent.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeCode",
+                "GitHub"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Google will stop offering Gemini 4 Argon in AI Studio on 15 December and route its API requests to Carbon; both now cost $4/$20 per million tokens.</strong>",
+              "html": "<p><strong>Google will stop offering Gemini 4 Argon in AI Studio on 15 December and route its API requests to Carbon; both now cost $4/$20 per million tokens.</strong> The subs carried this only as <a href=\"https://www.reddit.com/r/GeminiAI/comments/1yfsral/\" target=\"_blank\" rel=\"noopener noreferrer\">a title-only r/GeminiAI post</a> and <a href=\"https://www.reddit.com/r/GoogleGeminiAI/comments/1yfs3el/\" target=\"_blank\" rel=\"noopener noreferrer\">a two-point r/GoogleGeminiAI post</a> titled &quot;Google doubles API prices for Carbon and Argon&quot;. Google's changelog dates both changes to 1 December. Its deprecations page suggests <code>gemini-4-neon</code> for faster responses.</p>",
+              "text": "Google will stop offering Gemini 4 Argon in AI Studio on 15 December and route its API requests to Carbon; both now cost $4/$20 per million tokens. The subs carried this only as a title-only r/GeminiAI post and a two-point r/GoogleGeminiAI post titled \"Google doubles API prices for Carbon and Argon\". Google's changelog dates both changes to 1 December. Its deprecations page suggests gemini-4-neon for faster responses. Verified against the AI Studio changelog and deprecations page , read through a fetch agent.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://aistudio.google.com/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">the AI Studio changelog</a> and <a href=\"https://aistudio.google.com/docs/deprecations\" target=\"_blank\" rel=\"noopener noreferrer\">deprecations page</a>, read through a fetch agent.</p>",
+              "updated": null,
+              "sources": [
+                "r/GeminiAI",
+                "r/GoogleGeminiAI",
+                "aistudio.google.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Claude's desktop app is rolling out &quot;Projects (beta)&quot;, with a coordinator session that keeps track of work across chats.</strong>",
+              "html": "<p><strong>Claude's desktop app is rolling out &quot;Projects (beta)&quot;, with a coordinator session that keeps track of work across chats.</strong> In <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yf74ac/\" target=\"_blank\" rel=\"noopener noreferrer\">the 367-point r/ClaudeAI thread</a>, the author says they finish a piece of work and tell the coordinator what to do next. Per the thread's bot summary and commenters, it appears in the side panel after a desktop update and is still rolling out. One commenter says the coordinator sessions are cloud-only. The most upvoted objections are lock-in and losing work if an automated flag bans the account.</p>",
+              "text": "Claude's desktop app is rolling out \"Projects (beta)\", with a coordinator session that keeps track of work across chats. In the 367-point r/ClaudeAI thread , the author says they finish a piece of work and tell the coordinator what to do next. Per the thread's bot summary and commenters, it appears in the side panel after a desktop update and is still rolling out. One commenter says the coordinator sessions are cloud-only. The most upvoted objections are lock-in and losing work if an automated flag bans the account. Reported · not on Anthropic's news page as of 8 December.",
+              "status": "reported",
+              "status_html": "<p>Reported · not on Anthropic's news page as of 8 December.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeAI"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>ChatGPT Plus users say ordinary chat now counts against the same usage limit as Work.</strong>",
+              "html": "<p><strong>ChatGPT Plus users say ordinary chat now counts against the same usage limit as Work.</strong> In <a href=\"https://www.reddit.com/r/OpenAI/comments/1yf1qyn/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/OpenAI thread</a>, one Plus user says they used up the 5-hour window in under an hour for the first time. <a href=\"https://www.reddit.com/r/OpenAI/comments/1yf9fxk/\" target=\"_blank\" rel=\"noopener noreferrer\">Another post</a> mentions reports that the merge is being reversed for some users.</p>",
+              "text": "ChatGPT Plus users say ordinary chat now counts against the same usage limit as Work. In the r/OpenAI thread , one Plus user says they used up the 5-hour window in under an hour for the first time. Another post mentions reports that the merge is being reversed for some users. Reported · nothing about it on OpenAI's news page.",
+              "status": "reported",
+              "status_html": "<p>Reported · nothing about it on OpenAI's news page.</p>",
+              "updated": null,
+              "sources": [
+                "r/OpenAI"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>An Antigravity update added ten features that are switched off by default, including a single skills folder shared by every project.</strong>",
+              "html": "<p><strong>An Antigravity update added ten features that are switched off by default, including a single skills folder shared by every project.</strong> In <a href=\"https://www.reddit.com/r/GeminiAI/comments/1yf6m1u/\" target=\"_blank\" rel=\"noopener noreferrer\">the 192-point r/GeminiAI post</a>, the author lists grouped automation runs, auto-resume after a crash, and a context and quota display (a commenter found it under Appearance). The list also includes a privacy mode that hides your name and email, and the shared skills folder.</p>",
+              "text": "An Antigravity update added ten features that are switched off by default, including a single skills folder shared by every project. In the 192-point r/GeminiAI post , the author lists grouped automation runs, auto-resume after a crash, and a context and quota display (a commenter found it under Appearance). The list also includes a privacy mode that hides your name and email, and the shared skills folder. Single source · the author's linked video was not watched, and Google's release notes were not checked.",
+              "status": "single-source",
+              "status_html": "<p>Single source · the author's linked video was not watched, and Google's release notes were not checked.</p>",
+              "updated": null,
+              "sources": [
+                "r/GeminiAI"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Local models",
+          "category": "local",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>MiniMax's SSD release keeps KV cache on SSDs for servers; according to its own top comments, it does not run bigger models at home.</strong>",
+              "html": "<p><strong>MiniMax's SSD release keeps KV cache on SSDs for servers; according to its own top comments, it does not run bigger models at home.</strong> The posts in <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yf4as0/\" target=\"_blank\" rel=\"noopener noreferrer\">r/LocalLLaMA (2,266 points)</a> and <a href=\"https://www.reddit.com/r/singularity/comments/1yeykir/\" target=\"_blank\" rel=\"noopener noreferrer\">r/singularity (2,311)</a> are titled &quot;176x cheaper per GB&quot;. A commenter quotes the repo's docs: its <code>mflashkv_target.ko</code> kernel module &quot;takes exclusive control of the selected NVMe controller&quot;, so the SSD has to be dedicated to it. Another commenter says it needs a Hopper-class GPU, and others warn about SSD wear. It does nothing for a 96 GB Mac.</p>",
+              "text": "MiniMax's SSD release keeps KV cache on SSDs for servers; according to its own top comments, it does not run bigger models at home. The posts in r/LocalLLaMA (2,266 points) and r/singularity (2,311) are titled \"176x cheaper per GB\". A commenter quotes the repo's docs: its mflashkv_target.ko kernel module \"takes exclusive control of the selected NVMe controller\", so the SSD has to be dedicated to it. Another commenter says it needs a Hopper-class GPU, and others warn about SSD wear. It does nothing for a 96 GB Mac. Single source · the repo was not opened. A search found only a Tom's Hardware Italia report that MiniMax M4 reads part of its KV cache from SSD, and it does not name the tool.",
+              "status": "single-source",
+              "status_html": "<p>Single source · the repo was not opened. A search found only <a href=\"https://www.tomshw.it/hardware/minimax-m4-sposta-la-cache-su-ssd-serve-meno-memoria-sulle-gpu\" target=\"_blank\" rel=\"noopener noreferrer\">a Tom's Hardware Italia report</a> that MiniMax M4 reads part of its KV cache from SSD, and it does not name the tool.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA",
+                "r/singularity",
+                "tomshw.it"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Qwen4-35B-A3B was updated with an improved MTP module, and users report faster generation.</strong>",
+              "html": "<p><strong>Qwen4-35B-A3B was updated with an improved MTP module, and users report faster generation.</strong> In <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yf212f/\" target=\"_blank\" rel=\"noopener noreferrer\">the 536-point r/LocalLLaMA thread</a>, one commenter says draft acceptance rose from about 55% to about 75%, and latency fell 21–32% across 1–24 concurrent requests, without naming hardware. <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yfsvs7/\" target=\"_blank\" rel=\"noopener noreferrer\">A benchmark on two RTX 5060 Ti cards</a> measured gains of 3–18% depending on the prompt, and found 2 draft tokens best for chat and long context. Unsloth uploaded the new MTP the same day. Another commenter, quoting Unsloth's docs, notes the MTP head is built into every Qwen4 GGUF, so older downloads presumably need replacing.</p>",
+              "text": "Qwen4-35B-A3B was updated with an improved MTP module, and users report faster generation. In the 536-point r/LocalLLaMA thread , one commenter says draft acceptance rose from about 55% to about 75%, and latency fell 21–32% across 1–24 concurrent requests, without naming hardware. A benchmark on two RTX 5060 Ti cards measured gains of 3–18% depending on the prompt, and found 2 draft tokens best for chat and long context. Unsloth uploaded the new MTP the same day. Another commenter, quoting Unsloth's docs, notes the MTP head is built into every Qwen4 GGUF, so older downloads presumably need replacing. Single source for each figure.",
+              "status": "single-source",
+              "status_html": "<p>Single source for each figure.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>According to vLLM, Qwen4-35B-A3B was trained to keep its KV cache in NVFP4, so a 4-bit cache may cost little quality.</strong>",
+              "html": "<p><strong>According to vLLM, Qwen4-35B-A3B was trained to keep its KV cache in NVFP4, so a 4-bit cache may cost little quality.</strong> <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yf9yel/\" target=\"_blank\" rel=\"noopener noreferrer\">The 509-point post</a> quotes vLLM's announcement: &quot;Only the 10 Qwen Sparse Attention (QSA) layers keep a KV cache, in NVFP4, which the model is trained for; the 30 Gated DeltaNet layers keep a fixed-size state.&quot; Commenters point out that NVFP4 is not llama.cpp's integer Q4, and several ask for data. NVFP4 is an NVIDIA format, so my reading is that this says little about MLX on the Mac.</p>",
+              "text": "According to vLLM, Qwen4-35B-A3B was trained to keep its KV cache in NVFP4, so a 4-bit cache may cost little quality. The 509-point post quotes vLLM's announcement: \"Only the 10 Qwen Sparse Attention (QSA) layers keep a KV cache, in NVFP4, which the model is trained for; the 30 Gated DeltaNet layers keep a fixed-size state.\" Commenters point out that NVFP4 is not llama.cpp's integer Q4, and several ask for data. NVFP4 is an NVIDIA format, so my reading is that this says little about MLX on the Mac. Reported · vLLM's post was not opened.",
+              "status": "reported",
+              "status_html": "<p>Reported · <a href=\"https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b\" target=\"_blank\" rel=\"noopener noreferrer\">vLLM's post</a> was not opened.</p>",
+              "updated": "2026-12-04",
+              "sources": [
+                "r/LocalLLaMA",
+                "vllm.ai"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A Q8 n-gram table looks as good as BF16 for Qwen4, despite a 293-point PSA saying otherwise.</strong>",
+              "html": "<p><strong>A Q8 n-gram table looks as good as BF16 for Qwen4, despite a 293-point PSA saying otherwise.</strong> In <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yfceun/\" target=\"_blank\" rel=\"noopener noreferrer\">the PSA thread</a>, commenters cite Unsloth's table: BF16 at 41 GB and Q8_0 at 21.8 GB have the same mean KLD, 0.0352. One user measured a KL of 0.015 between the two on an RTX 3090, with the same top token 94.6% of the time. <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yfkco4/\" target=\"_blank\" rel=\"noopener noreferrer\">A separate benchmark</a> on a 9070 XT plus a 3080 found no speed difference between Q4, Q8 and BF16 tables. One commenter warns that SSD-offload results can look better than they are because the OS caches the file in memory. On a 96 GB Mac, the Q8 table saves about 19 GB.</p>",
+              "text": "A Q8 n-gram table looks as good as BF16 for Qwen4, despite a 293-point PSA saying otherwise. In the PSA thread , commenters cite Unsloth's table: BF16 at 41 GB and Q8_0 at 21.8 GB have the same mean KLD, 0.0352. One user measured a KL of 0.015 between the two on an RTX 3090, with the same top token 94.6% of the time. A separate benchmark on a 9070 XT plus a 3080 found no speed difference between Q4, Q8 and BF16 tables. One commenter warns that SSD-offload results can look better than they are because the OS caches the file in memory. On a 96 GB Mac, the Q8 table saves about 19 GB. Reported · Unsloth's page was not opened.",
+              "status": "reported",
+              "status_html": "<p>Reported · Unsloth's page was not opened.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The argument over whether Qwen4-35B-A3B matches Qwen3.8 Flash-Next is going against it on single-session quality.</strong>",
+              "html": "<p><strong>The argument over whether Qwen4-35B-A3B matches Qwen3.8 Flash-Next is going against it on single-session quality.</strong> The author of <a href=\"https://www.reddit.com/r/LocalLLM/comments/1yf3wa4/\" target=\"_blank\" rel=\"noopener noreferrer\">the 239-point r/LocalLLM post</a> runs it with pi agent on an AMD GPU with 72 GB of DDR4. They find it worse than Flash-Next and Qwen3.8-27B at language and at understanding intent, but better at writing tests and clean code. Some commenters reply that it wins on throughput: a Strix Halo user runs 5–10 sessions at Q8, each faster than one Flash-Next session. Another uses it as the executor under a frontier model's plan. On a <a href=\"https://www.reddit.com/r/ollama/comments/1yfow5g/\" target=\"_blank\" rel=\"noopener noreferrer\">24 GB Mac Mini M4 Pro</a>, one user gets 34–44 tok/s at IQ2_XS in Ollama with the n-gram table paged from SSD, and says <code>presence_penalty 1.5</code> stopped its thinking loops. A commenter with the same Mac reports 50+ tok/s at 4-bit with Splash. None of this changes the Tips guide: Qwen3.8-27B stays the default.</p>",
+              "text": "The argument over whether Qwen4-35B-A3B matches Qwen3.8 Flash-Next is going against it on single-session quality. The author of the 239-point r/LocalLLM post runs it with pi agent on an AMD GPU with 72 GB of DDR4. They find it worse than Flash-Next and Qwen3.8-27B at language and at understanding intent, but better at writing tests and clean code. Some commenters reply that it wins on throughput: a Strix Halo user runs 5–10 sessions at Q8, each faster than one Flash-Next session. Another uses it as the executor under a frontier model's plan. On a 24 GB Mac Mini M4 Pro , one user gets 34–44 tok/s at IQ2_XS in Ollama with the n-gram table paged from SSD, and says presence_penalty 1.5 stopped its thinking loops. A commenter with the same Mac reports 50+ tok/s at 4-bit with Splash. None of this changes the Tips guide: Qwen3.8-27B stays the default. Single source for each setup.",
+              "status": "single-source",
+              "status_html": "<p>Single source for each setup.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLM",
+                "r/ollama"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Uncensored Qwen4 fine-tunes have arrived, with benchmarks their makers ran themselves.</strong>",
+              "html": "<p><strong>Uncensored Qwen4 fine-tunes have arrived, with benchmarks their makers ran themselves.</strong> nokeep.ai's <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yf9a5w/\" target=\"_blank\" rel=\"noopener noreferrer\">Unbound (650 points)</a> also sells API access. The individual author of <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yfvlfl/\" target=\"_blank\" rel=\"noopener noreferrer\">a &quot;Cyber&quot; variant</a> reports refusals falling from 98.1% to 9.6%, at a cost of one hard LiveCodeBench problem (12/32 against 13/32). They also say naive refusal removal broke Qwen4's coding because of its Hyper-Connections, dropping hard LiveCodeBench from 6/16 to 1/16.</p>",
+              "text": "Uncensored Qwen4 fine-tunes have arrived, with benchmarks their makers ran themselves. nokeep.ai's Unbound (650 points) also sells API access. The individual author of a \"Cyber\" variant reports refusals falling from 98.1% to 9.6%, at a cost of one hard LiveCodeBench problem (12/32 against 13/32). They also say naive refusal removal broke Qwen4's coding because of its Hyper-Connections, dropping hard LiveCodeBench from 6/16 to 1/16. Single source each, the makers' own runs.",
+              "status": "single-source",
+              "status_html": "<p>Single source each, the makers' own runs.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>In a 574-point thread, r/LocalLLaMA users say they are switching from LM Studio to Unsloth Desktop.</strong>",
+              "html": "<p><strong>In a 574-point thread, r/LocalLLaMA users say they are switching from LM Studio to Unsloth Desktop.</strong> The post's speeds were measured on an 8 GB RTX 4070, which says nothing about a Mac. In <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yflmzs/\" target=\"_blank\" rel=\"noopener noreferrer\">the comments</a>, users prefer Unsloth Desktop because it is open source and has built-in tools. One says LM Studio's search runs in LM Studio's cloud. The Tips guide still lists LM Studio first; I have not checked whether Unsloth Desktop runs MLX models.</p>",
+              "text": "In a 574-point thread, r/LocalLLaMA users say they are switching from LM Studio to Unsloth Desktop. The post's speeds were measured on an 8 GB RTX 4070, which says nothing about a Mac. In the comments , users prefer Unsloth Desktop because it is open source and has built-in tools. One says LM Studio's search runs in LM Studio's cloud. The Tips guide still lists LM Studio first; I have not checked whether Unsloth Desktop runs MLX models. Reported.",
+              "status": "reported",
+              "status_html": "<p>Reported.</p>",
+              "updated": null,
+              "sources": [
+                "r/LocalLLaMA"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Agent tips and technique",
+          "category": "tips",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A user says <code>claude -p</code> uses 25% more subscription quota than interactive <code>claude</code> unless <code>CLAUDE_CODE_ENTRYPOINT</code> is set.</strong>",
+              "html": "<p><strong>A user says <code>claude -p</code> uses 25% more subscription quota than interactive <code>claude</code> unless <code>CLAUDE_CODE_ENTRYPOINT</code> is set.</strong> In <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yflrtb/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/ClaudeAI PSA</a>, the author explains that Claude Code reports an entrypoint with each request. Interactive use sends <code>cli</code>, while <code>claude -p</code> sends <code>sdk-cli</code>, &quot;and that triggers 25% more expensive tokens&quot;. Setting the variable to almost anything other than <code>cli</code> removes the difference, they say, though Anthropic doesn't document what it is for. A commenter adds that Fable costs 4× on a subscription against 2× on the API. This matters for headless and scheduled jobs.</p>",
+              "text": "A user says claude -p uses 25% more subscription quota than interactive claude unless CLAUDE_CODE_ENTRYPOINT is set. In the r/ClaudeAI PSA , the author explains that Claude Code reports an entrypoint with each request. Interactive use sends cli , while claude -p sends sdk-cli , \"and that triggers 25% more expensive tokens\". Setting the variable to almost anything other than cli removes the difference, they say, though Anthropic doesn't document what it is for. A commenter adds that Fable costs 4× on a subscription against 2× on the API. This matters for headless and scheduled jobs. Single source · the author's linked write-up was not opened. The variable is not in the 2.1.339 notes, and I did not check the docs.",
+              "status": "single-source",
+              "status_html": "<p>Single source · the author's linked write-up was not opened. The variable is not in the 2.1.339 notes, and I did not check the docs.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeAI"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Measuring visible text separately from output tokens showed that a <code>CLAUDE.md</code> length rule cut tokens by 44% but visible text by only 21%.</strong>",
+              "html": "<p><strong>Measuring visible text separately from output tokens showed that a <code>CLAUDE.md</code> length rule cut tokens by 44% but visible text by only 21%.</strong> In <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yfx8ho/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/ClaudeAI post</a>, the author attributes most of the gap to thinking: replies with a thinking block fell from 72% to 54%, while the model moved to mostly Opus 5.5. Their advice: count characters, not tokens. And before a before-and-after test, copy <code>~/.claude/projects</code>, because session logs are deleted after 30 days by default (<code>cleanupPeriodDays</code>).</p>",
+              "text": "Measuring visible text separately from output tokens showed that a CLAUDE.md length rule cut tokens by 44% but visible text by only 21%. In the r/ClaudeAI post , the author attributes most of the gap to thinking: replies with a thinking block fell from 72% to 54%, while the model moved to mostly Opus 5.5. Their advice: count characters, not tokens. And before a before-and-after test, copy ~/.claude/projects , because session logs are deleted after 30 days by default ( cleanupPeriodDays ). Single source · the author says the earlier sample is small and was not random.",
+              "status": "single-source",
+              "status_html": "<p>Single source · the author says the earlier sample is small and was not random.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeAI"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>One agent beat a three-agent relay and a parallel setup on a writing task, using less time and fewer tokens.</strong>",
+              "html": "<p><strong>One agent beat a three-agent relay and a parallel setup on a writing task, using less time and fewer tokens.</strong> In <a href=\"https://www.reddit.com/r/AI_Agents/comments/1yfygnk/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/AI_Agents post</a>, a single Sonnet 5.5 agent took 1–2 minutes and 156K–292K tokens, and passed review on the first try. Sequential agents took about 4 minutes and about 500K tokens; parallel readers took 5–6 minutes and over 900K. The author would still split off a step that stands alone, runs truly in parallel, needs a fresh-context check, or reads heavily but returns only conclusions. They work at LobeHub, and the feature they wrote about is LobeHub's.</p>",
+              "text": "One agent beat a three-agent relay and a parallel setup on a writing task, using less time and fewer tokens. In the r/AI_Agents post , a single Sonnet 5.5 agent took 1–2 minutes and 156K–292K tokens, and passed review on the first try. Sequential agents took about 4 minutes and about 500K tokens; parallel readers took 5–6 minutes and over 900K. The author would still split off a step that stands alone, runs truly in parallel, needs a fresh-context check, or reads heavily but returns only conclusions. They work at LobeHub, and the feature they wrote about is LobeHub's. Single source · one task, two runs per setup; it matches the fold-back guidance in Tips.",
+              "status": "single-source",
+              "status_html": "<p>Single source · one task, two runs per setup; it matches the fold-back guidance in Tips.</p>",
+              "updated": null,
+              "sources": [
+                "r/AI_Agents"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>One SQLite file with keyword search scored 92.6% on LongMemEval-S with Haiku 5.5, at $0.0065 a question.</strong>",
+              "html": "<p><strong>One SQLite file with keyword search scored 92.6% on LongMemEval-S with Haiku 5.5, at $0.0065 a question.</strong> In <a href=\"https://www.reddit.com/r/LLMDevs/comments/1yfvng8/\" target=\"_blank\" rel=\"noopener noreferrer\">the r/LLMDevs post</a>, the author reports that this beat the full history in the prompt (92.0% at $0.254 a question, on a 50-question sample). The memory uses FTS5 BM25 with no embeddings. It misses synonyms (&quot;siblings&quot; against &quot;my brother&quot;) unless the agent searches again, and the author tuned its answer rules after reading benchmark errors.</p>",
+              "text": "One SQLite file with keyword search scored 92.6% on LongMemEval-S with Haiku 5.5, at $0.0065 a question. In the r/LLMDevs post , the author reports that this beat the full history in the prompt (92.0% at $0.254 a question, on a 50-question sample). The memory uses FTS5 BM25 with no embeddings. It misses synonyms (\"siblings\" against \"my brother\") unless the agent searches again, and the author tuned its answer rules after reading benchmark errors. Single source · run logs are in the repo , not checked.",
+              "status": "single-source",
+              "status_html": "<p>Single source · run logs are in <a href=\"https://github.com/kimseungdae/agent-longterm-context\" target=\"_blank\" rel=\"noopener noreferrer\">the repo</a>, not checked.</p>",
+              "updated": null,
+              "sources": [
+                "r/LLMDevs",
+                "GitHub"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Notable builds",
+          "category": "builds",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A chemistry teacher with no coding experience used Claude Code to build ChemFig Studio, a free offline tool for drawing chemistry figures.</strong>",
+              "html": "<p><strong>A chemistry teacher with no coding experience used Claude Code to build ChemFig Studio, a free offline tool for drawing chemistry figures.</strong> In <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yey3az/\" target=\"_blank\" rel=\"noopener noreferrer\">the 357-point r/ClaudeAI post</a>, the author says the figures are computed from real chemistry, such as titration pH from the full charge balance. The tool can generate Forms A through H of a test, each with its own answer key. They built automated checks for the science and show a &quot;Computed values&quot; panel with every figure. They mapped all 34 figure types first, then built them over six versions. Some figures took a lot of back-and-forth.</p>",
+              "text": "A chemistry teacher with no coding experience used Claude Code to build ChemFig Studio, a free offline tool for drawing chemistry figures. In the 357-point r/ClaudeAI post , the author says the figures are computed from real chemistry, such as titration pH from the full charge balance. The tool can generate Forms A through H of a test, each with its own answer key. They built automated checks for the science and show a \"Computed values\" panel with every figure. They mapped all 34 figure types first, then built them over six versions. Some figures took a lot of back-and-forth. Single source · the repo was not opened.",
+              "status": "single-source",
+              "status_html": "<p>Single source · <a href=\"https://github.com/redoxkiln/ChemFig-Studio\" target=\"_blank\" rel=\"noopener noreferrer\">the repo</a> was not opened.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeAI",
+                "GitHub"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "AI in robotics and hardware",
+          "category": "robotics",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A hobbyist built a 3D-printed hexapod with Gemini's help, but says Gemini was poor at checking the design.</strong>",
+              "html": "<p><strong>A hobbyist built a 3D-printed hexapod with Gemini's help, but says Gemini was poor at checking the design.</strong> In <a href=\"https://www.reddit.com/r/robotics/comments/1yefy8u/\" target=\"_blank\" rel=\"noopener noreferrer\">the 180-point r/robotics thread</a>, the builder says the legs needed little tuning, the top deck needed the most changes, and checking dimensions and wiring &quot;all came down to me&quot;. A commenter's team has about 40 coding-agent roles writing code for a small desk robot. Since mid-November, their rule is that nothing merges until someone runs it on a physical unit and pastes the log lines, because the simulator moves no real servo.</p>",
+              "text": "A hobbyist built a 3D-printed hexapod with Gemini's help, but says Gemini was poor at checking the design. In the 180-point r/robotics thread , the builder says the legs needed little tuning, the top deck needed the most changes, and checking dimensions and wiring \"all came down to me\". A commenter's team has about 40 coding-agent roles writing code for a small desk robot. Since mid-November, their rule is that nothing merges until someone runs it on a physical unit and pastes the log lines, because the simulator moves no real servo. Single source each.",
+              "status": "single-source",
+              "status_html": "<p>Single source each.</p>",
+              "updated": null,
+              "sources": [
+                "r/robotics"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Ideas worth sitting with",
+          "category": "ideas",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Microsoft's &quot;Freehand&quot; paper reportedly beat the Claude Code, Codex and Gemini CLI harnesses using a 200-word prompt and one bash tool.</strong>",
+              "html": "<p><strong>Microsoft's &quot;Freehand&quot; paper reportedly beat the Claude Code, Codex and Gemini CLI harnesses using a 200-word prompt and one bash tool.</strong> <a href=\"https://www.reddit.com/r/LLMDevs/comments/1yfpltx/\" target=\"_blank\" rel=\"noopener noreferrer\">The r/LLMDevs post</a> links a news write-up, which says the model manages its own memory. It reports about 5 points better on average across 11 scenarios, at roughly half the cost, but only with frontier models. The objections are worth as much as the claim. A 5-point average can hide a wide spread between scenarios. And a model that edits its own context breaks prompt caching, which may cost more than the tokens it saves.</p>",
+              "text": "Microsoft's \"Freehand\" paper reportedly beat the Claude Code, Codex and Gemini CLI harnesses using a 200-word prompt and one bash tool. The r/LLMDevs post links a news write-up, which says the model manages its own memory. It reports about 5 points better on average across 11 scenarios, at roughly half the cost, but only with frontier models. The objections are worth as much as the claim. A 5-point average can hide a wide spread between scenarios. And a model that edits its own context breaks prompt caching, which may cost more than the tokens it saves. Reported · the paper was not opened.",
+              "status": "reported",
+              "status_html": "<p>Reported · the paper was not opened.</p>",
+              "updated": null,
+              "sources": [
+                "r/LLMDevs"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Anthropic's Levent Alpöge says he and Claude proved the abc conjecture, effective Roth, effective Mordell and Vojta, and gave a new proof of ERH, Artin and Dedekind.</strong>",
+              "html": "<p><strong>Anthropic's Levent Alpöge says he and Claude proved the abc conjecture, effective Roth, effective Mordell and Vojta, and gave a new proof of ERH, Artin and Dedekind.</strong> It was the biggest story by score: <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yfk296/\" target=\"_blank\" rel=\"noopener noreferrer\">886 points</a> and <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yfqa07/\" target=\"_blank\" rel=\"noopener noreferrer\">376</a> in r/ClaudeAI, and <a href=\"https://www.reddit.com/r/singularity/comments/1yfi6wr/\" target=\"_blank\" rel=\"noopener noreferrer\">837 in r/singularity</a>. The r/ClaudeAI bot summary says the work used unreleased internal models and a great deal of compute, and that the full proofs have not been released. One commenter compares it to &quot;closing a ticket after only pushing function signatures with a TODO inside.&quot; An r/singularity commenter posts a screenshot of someone saying it would be &quot;substantially bigger than his original Riemann Hypothesis breakthrough&quot;, if it holds up.</p>",
+              "text": "Anthropic's Levent Alpöge says he and Claude proved the abc conjecture, effective Roth, effective Mordell and Vojta, and gave a new proof of ERH, Artin and Dedekind. It was the biggest story by score: 886 points and 376 in r/ClaudeAI, and 837 in r/singularity . The r/ClaudeAI bot summary says the work used unreleased internal models and a great deal of compute, and that the full proofs have not been released. One commenter compares it to \"closing a ticket after only pushing function signatures with a TODO inside.\" An r/singularity commenter posts a screenshot of someone saying it would be \"substantially bigger than his original Riemann Hypothesis breakthrough\", if it holds up. Unconfirmed · it is not on Anthropic's news page, a web search found nothing linking Alpöge to the abc conjecture, and the posts are links I did not open.",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · it is not on Anthropic's news page, a web search found nothing linking Alpöge to the abc conjecture, and the posts are links I did not open.</p>",
+              "updated": null,
+              "sources": [
+                "r/ClaudeAI",
+                "r/singularity"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Sub triage",
+          "category": "meta",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "r/ClaudeCode was again led by complaints that Claude got worse or more restrictive (106 and 74 points), plus an account suspension thread; I read none of them.",
+              "html": "<p>r/ClaudeCode was again led by complaints that Claude got worse or more restrictive (<a href=\"https://www.reddit.com/r/ClaudeCode/comments/1yfoy01/\" target=\"_blank\" rel=\"noopener noreferrer\">106</a> and <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1yfc3id/\" target=\"_blank\" rel=\"noopener noreferrer\">74 points</a>), plus an account suspension thread; I read none of them. <code>arduino</code> had one possible AI post, <a href=\"https://www.reddit.com/r/arduino/comments/1ye15yt/\" target=\"_blank\" rel=\"noopener noreferrer\">a tool that turns a photo of a schematic into build steps (222)</a>, which I didn't read. Its top post was a camera build with no AI. <code>MachineLearning</code>'s second-highest post was &quot;This sub feels quite dead&quot; (119). <code>AI_Agents</code> carried one useful measured post at 1 point.</p>",
+              "text": "r/ClaudeCode was again led by complaints that Claude got worse or more restrictive ( 106 and 74 points ), plus an account suspension thread; I read none of them. arduino had one possible AI post, a tool that turns a photo of a schematic into build steps (222) , which I didn't read. Its top post was a camera build with no AI. MachineLearning 's second-highest post was \"This sub feels quite dead\" (119). AI_Agents carried one useful measured post at 1 point.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/ClaudeCode",
+                "r/arduino"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> all sixteen subreddits returned a hot list through the scan.",
+              "html": "<p><strong>Read:</strong> all sixteen subreddits returned a hot list through the scan. Twenty-two posts were fetched in full, and several text posts were read from the saved hot lists. <strong>Sources checked</strong> through a fetch agent: Anthropic news, the Claude Code v2.1.339 release, OpenAI news, the OpenAI API changelog (truncated; only the top was read verbatim), Mistral news, and the AI Studio changelog and deprecations page (ai.google.dev now redirects to aistudio.google.com). The Google Gemini models blog again loaded with no article list. Anthropic's news page shows a 8 December &quot;Announcements&quot; heading with no title or link in the fetched text, so I could not tell what it is.</p>",
+              "text": "Read: all sixteen subreddits returned a hot list through the scan. Twenty-two posts were fetched in full, and several text posts were read from the saved hot lists. Sources checked through a fetch agent: Anthropic news, the Claude Code v2.1.339 release, OpenAI news, the OpenAI API changelog (truncated; only the top was read verbatim), Mistral news, and the AI Studio changelog and deprecations page (ai.google.dev now redirects to aistudio.google.com). The Google Gemini models blog again loaded with no article list. Anthropic's news page shows a 8 December \"Announcements\" heading with no title or link in the fetched text, so I could not tell what it is.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong>",
+              "html": "<p><strong>Announced, not discussed:</strong></p>\n<ul>\n<li><a href=\"https://openai.com/index/millennium-expands-openai-access/\" target=\"_blank\" rel=\"noopener noreferrer\">Millennium expands access to OpenAI models and expertise</a> (OpenAI, 8 December), title only.</li>\n<li><a href=\"https://github.com/openai/openai-java/releases/tag/v5.0.0\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI Java SDK 5.0</a> (6 December): a standalone Responses API package and removal of retired APIs.</li>\n<li>Mistral published nothing between 5 and 8 December.</li>\n</ul>",
+              "text": "Announced, not discussed: Millennium expands access to OpenAI models and expertise (OpenAI, 8 December), title only. OpenAI Java SDK 5.0 (6 December): a standalone Responses API package and removal of retired APIs. Mistral published nothing between 5 and 8 December. Verified against each listing page, as relayed by the fetch agent.",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against each listing page, as relayed by the fetch agent.</p>",
+              "updated": null,
+              "sources": [
+                "OpenAI",
+                "GitHub"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> qwen4-35b-a3b-unbound and gsq-rco (covered under Local models); ssds (MiniMax, covered); automations (Antigravity, covered); fyi (a cross…",
+              "html": "<p><strong>Flagged terms set aside:</strong> <code>qwen4-35b-a3b-unbound</code> and <code>gsq-rco</code> (covered under Local models); <code>ssds</code> (MiniMax, covered); <code>automations</code> (Antigravity, covered); <code>fyi</code> (a cross-posted tip, with 8 and 1 points, that Gemini trains on chats by default, paid plans included; title only, not checked); <code>onedrive</code>, <code>onedrive-synced</code> and <code>sharepoint</code> (one cross-posted skill that publishes artifacts to SharePoint through a synced OneDrive folder, 0–5 points); <code>zapier</code> (one question about n8n against Claude Code, cross-posted, replies not read); <code>opus5.5</code> (a spacing variant of Opus 5.5); <code>pcs</code> (two unrelated mini-PC posts); <code>embeddings</code> (two unrelated r/MachineLearning projects); <code>gemma3</code> (an older model in comparison posts); <code>microduck</code> (a hobby robot with no AI); <code>x3d</code> (a CPU model name).</p>",
+              "text": "Flagged terms set aside: qwen4-35b-a3b-unbound and gsq-rco (covered under Local models); ssds (MiniMax, covered); automations (Antigravity, covered); fyi (a cross-posted tip, with 8 and 1 points, that Gemini trains on chats by default, paid plans included; title only, not checked); onedrive , onedrive-synced and sharepoint (one cross-posted skill that publishes artifacts to SharePoint through a synced OneDrive folder, 0–5 points); zapier (one question about n8n against Claude Code, cross-posted, replies not read); opus5.5 (a spacing variant of Opus 5.5); pcs (two unrelated mini-PC posts); embeddings (two unrelated r/MachineLearning projects); gemma3 (an older model in comparison posts); microduck (a hobby robot with no AI); x3d (a CPU model name).",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Not read, despite high scores: a post saying someone &quot;debugged&quot; US federal law and found 65,000 errors (893 points), and posts on Dario Amodei backing a glob…",
+              "html": "<p>Not read, despite high scores: a post saying someone &quot;debugged&quot; US federal law and found 65,000 errors (893 points), and posts on Dario Amodei backing a global AI pause if China joins (181 and 66). I fetched <a href=\"https://www.reddit.com/r/singularity/comments/1yffe4g/\" target=\"_blank\" rel=\"noopener noreferrer\">the 902-point post about physicists testing AI on 50 unpublished problems</a>, but none of its comments names a source.</p>",
+              "text": "Not read, despite high scores: a post saying someone \"debugged\" US federal law and found 65,000 errors (893 points), and posts on Dario Amodei backing a global AI pause if China joins (181 and 66). I fetched the 902-point post about physicists testing AI on 50 unpublished problems , but none of its comments names a source.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/singularity"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "Weekly AI digest",
@@ -8664,21 +9092,22 @@
       "items": [
         {
           "headline": "<strong>Gemini 4 Argon is now a cheap second opinion, while the introductory API price lasts — but Google is pulling Pro-tier access down-market at the same time.</strong>",
-          "html": "<p><strong>Gemini 4 Argon is now a cheap second opinion, while the introductory API price lasts — but Google is pulling Pro-tier access down-market at the same time.</strong> Generally available from 13 October in the Gemini app, AI Mode in Search and the API, and included on Google AI Pro at $20 as well as Ultra. API pricing is <strong>$2 per million input tokens and $10 per million output</strong>, with a 95% discount on cached input, and a 1 million token unified input-plus-output limit. That makes it the cheapest frontier-class model to cross-check a long document against. Two practical limits: on the Pro plan users report a 5-hour window exhausted in roughly 10 messages (the window is metered in tokens, not messages, so a long context burns it fast), and it is not yet in Antigravity for Pro subscribers. The one comparison worth anything so far is a time difference — roughly 5 minutes against Opus 5.5's 14 on the same one-shot build — and one report of fewer safety-driven model drops on auth and security code.\nFrom 13 November, the $4.99 AI Plus plan loses Pro model access entirely — Flash and Flash-Lite only — so keeping Pro means moving to the $20 AI Pro tier, a fourfold price increase for anyone who bought AI Plus for Pro access. Existing Pro conversations stay readable but continue on a different model after the cutover.\nIts successor is already announced. Gemini 4 Carbon (28 October) has the same $2/$10 launch price, rising to $4/$20. Artificial Analysis ranks it first overall, measures it at about 23% below Opus 5.5 at max effort per task, and puts its hallucination rate at 11% against 50% for Opus 5.5. It was limited to selected cyber defenders and trusted partners at launch and became generally available on 10 November.\nFor the cheap second-opinion role, <strong>Gemini 4 Hydrogen</strong> (<code>gemini-4-hydrogen</code>, generally available 12 November) is now the lower-priced option: $1.50/$7.50 per million tokens, on the free tier as well as paid, with a new <code>xhigh</code> thinking level. One user reads its benchmarks as slightly above Argon's at about half the cost. Its speed claim (&quot;2.5x faster than 3.8 Flash&quot;) is disputed in the comments, and two users report it ignoring system instructions.</p>",
-          "text": "Gemini 4 Argon is now a cheap second opinion, while the introductory API price lasts — but Google is pulling Pro-tier access down-market at the same time. Generally available from 13 October in the Gemini app, AI Mode in Search and the API, and included on Google AI Pro at $20 as well as Ultra. API pricing is $2 per million input tokens and $10 per million output , with a 95% discount on cached input, and a 1 million token unified input-plus-output limit. That makes it the cheapest frontier-class model to cross-check a long document against. Two practical limits: on the Pro plan users report a 5-hour window exhausted in roughly 10 messages (the window is metered in tokens, not messages, so a long context burns it fast), and it is not yet in Antigravity for Pro subscribers. The one comparison worth anything so far is a time difference — roughly 5 minutes against Opus 5.5's 14 on the same one-shot build — and one report of fewer safety-driven model drops on auth and security code. From 13 November, the $4.99 AI Plus plan loses Pro model access entirely — Flash and Flash-Lite only — so keeping Pro means moving to the $20 AI Pro tier, a fourfold price increase for anyone who bought AI Plus for Pro access. Existing Pro conversations stay readable but continue on a different model after the cutover. Its successor is already announced. Gemini 4 Carbon (28 October) has the same $2/$10 launch price, rising to $4/$20. Artificial Analysis ranks it first overall, measures it at about 23% below Opus 5.5 at max effort per task, and puts its hallucination rate at 11% against 50% for Opus 5.5. It was limited to selected cyber defenders and trusted partners at launch and became generally available on 10 November. For the cheap second-opinion role, Gemini 4 Hydrogen ( gemini-4-hydrogen , generally available 12 November) is now the lower-priced option: $1.50/$7.50 per million tokens, on the free tier as well as paid, with a new xhigh thinking level. One user reads its benchmarks as slightly above Argon's at about half the cost. Its speed claim (\"2.5x faster than 3.8 Flash\") is disputed in the comments, and two users report it ignoring system instructions. Verified for availability, tiers, pricing, the expiry date and the token limit against Google's own announcement and consistent press coverage. The AI Plus downgrade is Verified against three independent outlets ( 9to5Google , Android Central , gHacks ); I did not open Google's own notice directly. The quota and comparison figures are Reported from user posts · the rollout thread , the head-to-head · 2026-10-14, AI Plus downgrade added 2026-10-17. Carbon's general availability and Hydrogen's release, prices, tiers and xhigh level are Verified against the AI Studio changelog , read via a summary; the Hydrogen comparisons are Reported · the Hydrogen launch thread · 2026-11-15",
+          "html": "<p><strong>Gemini 4 Argon is now a cheap second opinion, while the introductory API price lasts — but Google is pulling Pro-tier access down-market at the same time.</strong> Generally available from 13 October in the Gemini app, AI Mode in Search and the API, and included on Google AI Pro at $20 as well as Ultra. API pricing is <strong>$2 per million input tokens and $10 per million output</strong>, with a 95% discount on cached input, and a 1 million token unified input-plus-output limit. That makes it the cheapest frontier-class model to cross-check a long document against. Two practical limits: on the Pro plan users report a 5-hour window exhausted in roughly 10 messages (the window is metered in tokens, not messages, so a long context burns it fast), and it is not yet in Antigravity for Pro subscribers. The one comparison worth anything so far is a time difference — roughly 5 minutes against Opus 5.5's 14 on the same one-shot build — and one report of fewer safety-driven model drops on auth and security code.\nFrom 13 November, the $4.99 AI Plus plan loses Pro model access entirely — Flash and Flash-Lite only — so keeping Pro means moving to the $20 AI Pro tier, a fourfold price increase for anyone who bought AI Plus for Pro access. Existing Pro conversations stay readable but continue on a different model after the cutover.\nIts successor is already announced. Gemini 4 Carbon (28 October) has the same $2/$10 launch price, rising to $4/$20. Artificial Analysis ranks it first overall, measures it at about 23% below Opus 5.5 at max effort per task, and puts its hallucination rate at 11% against 50% for Opus 5.5. It was limited to selected cyber defenders and trusted partners at launch and became generally available on 10 November.\nFor the cheap second-opinion role, <strong>Gemini 4 Hydrogen</strong> (<code>gemini-4-hydrogen</code>, generally available 12 November) is now the lower-priced option: $1.50/$7.50 per million tokens, on the free tier as well as paid, with a new <code>xhigh</code> thinking level. One user reads its benchmarks as slightly above Argon's at about half the cost. Its speed claim (&quot;2.5x faster than 3.8 Flash&quot;) is disputed in the comments, and two users report it ignoring system instructions.\nArgon itself is on its way out. Introductory pricing ended on 30 November, and Carbon and Argon both now cost <strong>$4 per million input tokens and $20 per million output</strong>. From 15 December, Argon &quot;will no longer be available to select in Google AI Studio&quot;, and API requests to <code>gemini-4-argon</code> route automatically to <code>gemini-4-carbon</code>. Google suggests <code>gemini-4-neon</code> for faster responses. At that price, Hydrogen is now the cheap second opinion and Argon is not.</p>",
+          "text": "Gemini 4 Argon is now a cheap second opinion, while the introductory API price lasts — but Google is pulling Pro-tier access down-market at the same time. Generally available from 13 October in the Gemini app, AI Mode in Search and the API, and included on Google AI Pro at $20 as well as Ultra. API pricing is $2 per million input tokens and $10 per million output , with a 95% discount on cached input, and a 1 million token unified input-plus-output limit. That makes it the cheapest frontier-class model to cross-check a long document against. Two practical limits: on the Pro plan users report a 5-hour window exhausted in roughly 10 messages (the window is metered in tokens, not messages, so a long context burns it fast), and it is not yet in Antigravity for Pro subscribers. The one comparison worth anything so far is a time difference — roughly 5 minutes against Opus 5.5's 14 on the same one-shot build — and one report of fewer safety-driven model drops on auth and security code. From 13 November, the $4.99 AI Plus plan loses Pro model access entirely — Flash and Flash-Lite only — so keeping Pro means moving to the $20 AI Pro tier, a fourfold price increase for anyone who bought AI Plus for Pro access. Existing Pro conversations stay readable but continue on a different model after the cutover. Its successor is already announced. Gemini 4 Carbon (28 October) has the same $2/$10 launch price, rising to $4/$20. Artificial Analysis ranks it first overall, measures it at about 23% below Opus 5.5 at max effort per task, and puts its hallucination rate at 11% against 50% for Opus 5.5. It was limited to selected cyber defenders and trusted partners at launch and became generally available on 10 November. For the cheap second-opinion role, Gemini 4 Hydrogen ( gemini-4-hydrogen , generally available 12 November) is now the lower-priced option: $1.50/$7.50 per million tokens, on the free tier as well as paid, with a new xhigh thinking level. One user reads its benchmarks as slightly above Argon's at about half the cost. Its speed claim (\"2.5x faster than 3.8 Flash\") is disputed in the comments, and two users report it ignoring system instructions. Argon itself is on its way out. Introductory pricing ended on 30 November, and Carbon and Argon both now cost $4 per million input tokens and $20 per million output . From 15 December, Argon \"will no longer be available to select in Google AI Studio\", and API requests to gemini-4-argon route automatically to gemini-4-carbon . Google suggests gemini-4-neon for faster responses. At that price, Hydrogen is now the cheap second opinion and Argon is not. Verified for availability, tiers, pricing, the expiry date and the token limit against Google's own announcement and consistent press coverage. The AI Plus downgrade is Verified against three independent outlets ( 9to5Google , Android Central , gHacks ); I did not open Google's own notice directly. The quota and comparison figures are Reported from user posts · the rollout thread , the head-to-head · 2026-10-14, AI Plus downgrade added 2026-10-17. Carbon's general availability and Hydrogen's release, prices, tiers and xhigh level are Verified against the AI Studio changelog , read via a summary; the Hydrogen comparisons are Reported · the Hydrogen launch thread · 2026-11-15. The new prices and Argon's retirement are Verified against the AI Studio changelog (1 December entry) and deprecations page , read through a fetch agent · r/GeminiAI title · 2026-12-08",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> for availability, tiers, pricing, the expiry date and the token limit against Google's own announcement and consistent press coverage. The AI Plus downgrade is <strong>Verified</strong> against three independent outlets (<a href=\"https://9to5google.com/2026/10/14/gemini-ai-plus-loses-pro-november/\" target=\"_blank\" rel=\"noopener noreferrer\">9to5Google</a>, <a href=\"https://www.androidcentral.com/apps-software/google-wants-you-to-pay-more-for-using-gemini-pro-in-gemini-app-and-google-search\" target=\"_blank\" rel=\"noopener noreferrer\">Android Central</a>, <a href=\"https://www.ghacks.net/2026/10/16/google-removes-gemini-pro-models-from-the-4-99-ai-plus-plan-starting-november-13/\" target=\"_blank\" rel=\"noopener noreferrer\">gHacks</a>); I did not open Google's own notice directly. The quota and comparison figures are Reported from user posts · <a href=\"https://www.reddit.com/r/GoogleGeminiAI/comments/1x52yzi/\" target=\"_blank\" rel=\"noopener noreferrer\">the rollout thread</a>, <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1x56wuh/\" target=\"_blank\" rel=\"noopener noreferrer\">the head-to-head</a> · 2026-10-14, AI Plus downgrade added 2026-10-17. Carbon's general availability and Hydrogen's release, prices, tiers and <code>xhigh</code> level are <strong>Verified</strong> against <a href=\"https://aistudio.google.com/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">the AI Studio changelog</a>, read via a summary; the Hydrogen comparisons are Reported · <a href=\"https://www.reddit.com/r/GoogleGeminiAI/comments/1xv8sfv/\" target=\"_blank\" rel=\"noopener noreferrer\">the Hydrogen launch thread</a> · 2026-11-15</p>",
-          "updated": "2026-11-15",
+          "status_html": "<p><strong>Verified</strong> for availability, tiers, pricing, the expiry date and the token limit against Google's own announcement and consistent press coverage. The AI Plus downgrade is <strong>Verified</strong> against three independent outlets (<a href=\"https://9to5google.com/2026/10/14/gemini-ai-plus-loses-pro-november/\" target=\"_blank\" rel=\"noopener noreferrer\">9to5Google</a>, <a href=\"https://www.androidcentral.com/apps-software/google-wants-you-to-pay-more-for-using-gemini-pro-in-gemini-app-and-google-search\" target=\"_blank\" rel=\"noopener noreferrer\">Android Central</a>, <a href=\"https://www.ghacks.net/2026/10/16/google-removes-gemini-pro-models-from-the-4-99-ai-plus-plan-starting-november-13/\" target=\"_blank\" rel=\"noopener noreferrer\">gHacks</a>); I did not open Google's own notice directly. The quota and comparison figures are Reported from user posts · <a href=\"https://www.reddit.com/r/GoogleGeminiAI/comments/1x52yzi/\" target=\"_blank\" rel=\"noopener noreferrer\">the rollout thread</a>, <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1x56wuh/\" target=\"_blank\" rel=\"noopener noreferrer\">the head-to-head</a> · 2026-10-14, AI Plus downgrade added 2026-10-17. Carbon's general availability and Hydrogen's release, prices, tiers and <code>xhigh</code> level are <strong>Verified</strong> against <a href=\"https://aistudio.google.com/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">the AI Studio changelog</a>, read via a summary; the Hydrogen comparisons are Reported · <a href=\"https://www.reddit.com/r/GoogleGeminiAI/comments/1xv8sfv/\" target=\"_blank\" rel=\"noopener noreferrer\">the Hydrogen launch thread</a> · 2026-11-15. The new prices and Argon's retirement are <strong>Verified</strong> against <a href=\"https://aistudio.google.com/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">the AI Studio changelog</a> (1 December entry) and <a href=\"https://aistudio.google.com/docs/deprecations\" target=\"_blank\" rel=\"noopener noreferrer\">deprecations page</a>, read through a fetch agent · <a href=\"https://www.reddit.com/r/GeminiAI/comments/1yfsral/\" target=\"_blank\" rel=\"noopener noreferrer\">r/GeminiAI title</a> · 2026-12-08</p>",
+          "updated": "2026-12-08",
           "sources": [
             "9to5google.com",
             "androidcentral.com",
             "ghacks.net",
             "r/GoogleGeminiAI",
             "r/ClaudeCode",
-            "aistudio.google.com"
+            "aistudio.google.com",
+            "r/GeminiAI"
           ],
           "due": "2026-11-13",
-          "due_label": "AI Plus loses Pro model access); 2026-11-30 (introductory API pricing expires"
+          "due_label": "AI Plus loses Pro model access); 2026-11-30 (introductory API pricing expires); 2026-12-15 (Argon leaves AI Studio, API requests route to Carbon"
         },
         {
           "headline": "<strong>Match the model to the shape of the work, not to a quality ranking.</strong>",
@@ -8863,6 +9292,19 @@
           "due_label": null
         },
         {
+          "headline": "<strong>Headless <code>claude -p</code> may cost 25% more subscription quota than interactive use, according to one user.</strong>",
+          "html": "<p><strong>Headless <code>claude -p</code> may cost 25% more subscription quota than interactive use, according to one user.</strong> Claude Code reports an entrypoint with each request. Interactive <code>claude</code> sends <code>cli</code> and <code>claude -p</code> sends <code>sdk-cli</code>, which the user says &quot;triggers 25% more expensive tokens&quot;. By their account, setting <code>CLAUDE_CODE_ENTRYPOINT</code> to almost anything other than <code>cli</code> removes the difference. Anthropic doesn't document what the variable is for, so treat this as a billing claim, not a sanctioned setting. Measure a scheduled job's usage before and after rather than assume it. The same thread puts Fable at 4× on a subscription against 2× on the API.</p>",
+          "text": "Headless claude -p may cost 25% more subscription quota than interactive use, according to one user. Claude Code reports an entrypoint with each request. Interactive claude sends cli and claude -p sends sdk-cli , which the user says \"triggers 25% more expensive tokens\". By their account, setting CLAUDE_CODE_ENTRYPOINT to almost anything other than cli removes the difference. Anthropic doesn't document what the variable is for, so treat this as a billing claim, not a sanctioned setting. Measure a scheduled job's usage before and after rather than assume it. The same thread puts Fable at 4× on a subscription against 2× on the API. Single source · the author's linked write-up and the docs were not checked · the PSA · 2026-12-08",
+          "status": "single-source",
+          "status_html": "<p>Single source · the author's linked write-up and the docs were not checked · <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yflrtb/\" target=\"_blank\" rel=\"noopener noreferrer\">the PSA</a> · 2026-12-08</p>",
+          "updated": "2026-12-08",
+          "sources": [
+            "r/ClaudeAI"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
           "headline": "<strong>Keep an agent's prompt prefix byte-stable, because cache hits decide the bill more than the choice of model.</strong>",
           "html": "<p><strong>Keep an agent's prompt prefix byte-stable, because cache hits decide the bill more than the choice of model.</strong> One gateway saw 83% of 4.04B billed tokens land as cache reads, and one agent re-read 395k of 397k input tokens from cache on every call. What breaks the cache: a timestamp, session ID or tool result above the stable block; tools that are mounted, or merely reordered, between turns; switching models mid-loop, since each model has its own cache; and idle gaps longer than the cache lifetime. Sort any tool list built from a set or dict before serialising it; one replay went from 88% to 97% cached that way. To find a leak, diff the serialised request bodies of two consecutive turns and look for the first byte that differs.\nThe idle-gap cost is large in Claude Code too. One Pro user measured a message in a warm 65k-token chat at $0.007 to $0.015, and the same message after a break of over an hour at $0.157, about 4× a fresh chat. After a long break, start a new session with a short handoff instead. The status line JSON's <code>prompt_cache.expires_at</code> (v2.1.251 or later) says when the cached prefix goes cold, so a status line script can show the time left.\nA second measurement says how to come back. After a pause on an API key, a small fix cost about 9.8× its warm cost; <code>/compact</code> after the break still cost 9.7×, while <code>/clear</code> with a three-line handoff note cost about 1×. Changing the disallowed tools mid-task cost 22×, and changing effort did not break the cache. So compact before the cache goes cold or <code>/clear</code> with a note after it does, rather than resuming. A good handoff note carries decisions made, dead ends and what has been verified, not just the topic.</p>",
           "text": "Keep an agent's prompt prefix byte-stable, because cache hits decide the bill more than the choice of model. One gateway saw 83% of 4.04B billed tokens land as cache reads, and one agent re-read 395k of 397k input tokens from cache on every call. What breaks the cache: a timestamp, session ID or tool result above the stable block; tools that are mounted, or merely reordered, between turns; switching models mid-loop, since each model has its own cache; and idle gaps longer than the cache lifetime. Sort any tool list built from a set or dict before serialising it; one replay went from 88% to 97% cached that way. To find a leak, diff the serialised request bodies of two consecutive turns and look for the first byte that differs. The idle-gap cost is large in Claude Code too. One Pro user measured a message in a warm 65k-token chat at $0.007 to $0.015, and the same message after a break of over an hour at $0.157, about 4× a fresh chat. After a long break, start a new session with a short handoff instead. The status line JSON's prompt_cache.expires_at (v2.1.251 or later) says when the cached prefix goes cold, so a status line script can show the time left. A second measurement says how to come back. After a pause on an API key, a small fix cost about 9.8× its warm cost; /compact after the break still cost 9.7×, while /clear with a three-line handoff note cost about 1×. Changing the disallowed tools mid-task cost 22×, and changing effort did not break the cache. So compact before the cache goes cold or /clear with a note after it does, rather than resuming. A good handoff note carries decisions made, dead ends and what has been verified, not just the topic. Single source for the aggregate (the gateway's own traffic, disclosed); the fixes are Reported by several commenters · the 40k-call post · 2026-11-12. The cold-return costs are Single source, n=3 per case on one account; the prompt_cache field is Verified against the status line docs · the cost measurement · 2026-11-15. The /compact , /clear and tool-change multiples are Single source, read through a commenter's restatement of the author's table; the handoff-note contents are one commenter's · the 2x-to-10x post , the cache-maxxing thread · 2026-11-18",
@@ -9028,14 +9470,15 @@
         {
           "headline": "<strong>Claude Code deletes local session history after 30 days by default; <code>&quot;cleanupPeriodDays&quot;</code> changes that, and probably should not be set to forever.</strong>",
           "html": "<p><strong>Claude Code deletes local session history after 30 days by default; <code>&quot;cleanupPeriodDays&quot;</code> changes that, and probably should not be set to forever.</strong> One user found everything before August gone, with <code>~/.claude/history.jsonl</code> still holding their prompts back to January but none of Claude's replies. Avoid <code>0</code>, whose meaning nobody in the thread could confirm. Two replies are worth more than the setting itself: a long history imposes a startup and <code>/resume</code> penalty that eventually crashes Claude Code, so archiving sessions elsewhere beats retaining them in place; and for ordinary historical context, a habit that records decisions as you work beats keeping raw transcripts. Related: 2.1.304 fixed <code>CLAUDE_CODE_TRANSCRIPT_LOCAL_GC</code> dropping messages during disk cleanup, so retention and cleanup have had at least one real bug between them.</p>",
-          "text": "Claude Code deletes local session history after 30 days by default; \"cleanupPeriodDays\" changes that, and probably should not be set to forever. One user found everything before August gone, with ~/.claude/history.jsonl still holding their prompts back to January but none of Claude's replies. Avoid 0 , whose meaning nobody in the thread could confirm. Two replies are worth more than the setting itself: a long history imposes a startup and /resume penalty that eventually crashes Claude Code, so archiving sessions elsewhere beats retaining them in place; and for ordinary historical context, a habit that records decisions as you work beats keeping raw transcripts. Related: 2.1.304 fixed CLAUDE_CODE_TRANSCRIPT_LOCAL_GC dropping messages during disk cleanup, so retention and cleanup have had at least one real bug between them. Reported — the 30-day default and the setting name are one user's account corroborated by two replies, not checked against the settings reference ; the CLAUDE_CODE_TRANSCRIPT_LOCAL_GC fix is Verified against the changelog · the retention PSA · 2026-10-20",
+          "text": "Claude Code deletes local session history after 30 days by default; \"cleanupPeriodDays\" changes that, and probably should not be set to forever. One user found everything before August gone, with ~/.claude/history.jsonl still holding their prompts back to January but none of Claude's replies. Avoid 0 , whose meaning nobody in the thread could confirm. Two replies are worth more than the setting itself: a long history imposes a startup and /resume penalty that eventually crashes Claude Code, so archiving sessions elsewhere beats retaining them in place; and for ordinary historical context, a habit that records decisions as you work beats keeping raw transcripts. Related: 2.1.304 fixed CLAUDE_CODE_TRANSCRIPT_LOCAL_GC dropping messages during disk cleanup, so retention and cleanup have had at least one real bug between them. Reported — the 30-day default and the setting name are one user's account corroborated by two replies, not checked against the settings reference ; the CLAUDE_CODE_TRANSCRIPT_LOCAL_GC fix is Verified against the changelog · the retention PSA · 2026-10-20. A second user independently gives the same 30-day default and setting name, and lost their pre-September logs to it · the reply-length post · 2026-12-08",
           "status": "reported",
-          "status_html": "<p>Reported — the 30-day default and the setting name are one user's account corroborated by two replies, not checked against <a href=\"https://code.claude.com/docs/en/settings\" target=\"_blank\" rel=\"noopener noreferrer\">the settings reference</a>; the <code>CLAUDE_CODE_TRANSCRIPT_LOCAL_GC</code> fix is <strong>Verified</strong> against <a href=\"https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\" target=\"_blank\" rel=\"noopener noreferrer\">the changelog</a> · <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1xaejai/\" target=\"_blank\" rel=\"noopener noreferrer\">the retention PSA</a> · 2026-10-20</p>",
-          "updated": "2026-10-20",
+          "status_html": "<p>Reported — the 30-day default and the setting name are one user's account corroborated by two replies, not checked against <a href=\"https://code.claude.com/docs/en/settings\" target=\"_blank\" rel=\"noopener noreferrer\">the settings reference</a>; the <code>CLAUDE_CODE_TRANSCRIPT_LOCAL_GC</code> fix is <strong>Verified</strong> against <a href=\"https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md\" target=\"_blank\" rel=\"noopener noreferrer\">the changelog</a> · <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1xaejai/\" target=\"_blank\" rel=\"noopener noreferrer\">the retention PSA</a> · 2026-10-20. A second user independently gives the same 30-day default and setting name, and lost their pre-September logs to it · <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1yfx8ho/\" target=\"_blank\" rel=\"noopener noreferrer\">the reply-length post</a> · 2026-12-08</p>",
+          "updated": "2026-12-08",
           "sources": [
             "Anthropic",
             "GitHub",
-            "r/ClaudeCode"
+            "r/ClaudeCode",
+            "r/ClaudeAI"
           ],
           "due": null,
           "due_label": null
@@ -9056,13 +9499,14 @@
         },
         {
           "headline": "<strong>Auto mode is the default for Pro, Max and Team from 2026-08-14</strong>",
-          "html": "<p><strong>Auto mode is the default for Pro, Max and Team from 2026-08-14</strong>, and the classifier's per-tool-call token overhead is no longer billed on those plans. Worth a decision rather than a drift: this repo currently sets <code>defaultMode: acceptEdits</code> in <code>.claude/settings.json</code>, which is a different thing — auto mode routes tool calls through the classifier, <code>acceptEdits</code> just stops prompting on edits. Also note the containment is a state bound, not a per-command judgement: 3 consecutive denials or 20 total stops the model and escalates.</p>",
-          "text": "Auto mode is the default for Pro, Max and Team from 2026-08-14 , and the classifier's per-tool-call token overhead is no longer billed on those plans. Worth a decision rather than a drift: this repo currently sets defaultMode: acceptEdits in .claude/settings.json , which is a different thing — auto mode routes tool calls through the classifier, acceptEdits just stops prompting on edits. Also note the containment is a state bound, not a per-command judgement: 3 consecutive denials or 20 total stops the model and escalates. Verified against the announcement · 2026-08-09",
+          "html": "<p><strong>Auto mode is the default for Pro, Max and Team from 2026-08-14</strong>, and the classifier's per-tool-call token overhead is no longer billed on those plans. Worth a decision rather than a drift: this repo currently sets <code>defaultMode: acceptEdits</code> in <code>.claude/settings.json</code>, which is a different thing — auto mode routes tool calls through the classifier, <code>acceptEdits</code> just stops prompting on edits. Also note the containment is a state bound, not a per-command judgement: 3 consecutive denials or 20 total stops the model and escalates.\nThe local check is being retired. Claude Code 2.1.339 (7 December) &quot;Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it&quot;, with a second warning for hooks that edit tool input. The notes don't give a date. Before relying on auto mode, check that sessions get the server-side check.</p>",
+          "text": "Auto mode is the default for Pro, Max and Team from 2026-08-14 , and the classifier's per-tool-call token overhead is no longer billed on those plans. Worth a decision rather than a drift: this repo currently sets defaultMode: acceptEdits in .claude/settings.json , which is a different thing — auto mode routes tool calls through the classifier, acceptEdits just stops prompting on edits. Also note the containment is a state bound, not a per-command judgement: 3 consecutive denials or 20 total stops the model and escalates. The local check is being retired. Claude Code 2.1.339 (7 December) \"Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it\", with a second warning for hooks that edit tool input. The notes don't give a date. Before relying on auto mode, check that sessions get the server-side check. Verified against the announcement · 2026-08-09. The retirement warning is Verified against the v2.1.339 release , read through a fetch agent · 2026-12-08",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://claude.com/blog/auto-mode-default-in-claude-code\" target=\"_blank\" rel=\"noopener noreferrer\">the announcement</a> · 2026-08-09</p>",
-          "updated": "2026-08-09",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://claude.com/blog/auto-mode-default-in-claude-code\" target=\"_blank\" rel=\"noopener noreferrer\">the announcement</a> · 2026-08-09. The retirement warning is <strong>Verified</strong> against <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.339\" target=\"_blank\" rel=\"noopener noreferrer\">the v2.1.339 release</a>, read through a fetch agent · 2026-12-08</p>",
+          "updated": "2026-12-08",
           "sources": [
-            "Anthropic"
+            "Anthropic",
+            "GitHub"
           ],
           "due": null,
           "due_label": null
@@ -9578,7 +10022,7 @@
     {
       "theme": "Local models on a 96 GB M5 Ultra Mac Studio",
       "sub": false,
-      "lead_html": "<p>A standing setup guide, rewritten in place whenever a digest run finds something that beats a current pick. Last checked: 2026-12-05. Most of the speeds below were measured on the 256 GB M5 Ultra, not the 96 GB one, so treat them as upper bounds.</p>",
+      "lead_html": "<p>A standing setup guide, rewritten in place whenever a digest run finds something that beats a current pick. Last checked: 2026-12-08. Most of the speeds below were measured on the 256 GB M5 Ultra, not the 96 GB one, so treat them as upper bounds.</p>",
       "items": [
         {
           "headline": "<strong>Plan on about 72–86 GB for models, not 96.</strong>",
@@ -9620,6 +10064,20 @@
             "r/LocalLLM",
             "llmcheck.net",
             "Google"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Setting up Qwen4-35B-A3B.</strong>",
+          "html": "<p><strong>Setting up Qwen4-35B-A3B.</strong> Download GGUFs dated after 7 December: Qwen updated the MTP module, and since Unsloth builds it into every GGUF, older files presumably carry the old one. Users report draft acceptance rising from about 55% to 75%, and 3–18% faster generation on two RTX 5060 Ti cards. Take the n-gram table at Q8_0, not BF16. Commenters cite Unsloth's measurements of identical mean KLD (0.0352) at 21.8 GB against 41 GB, which saves about 19 GB here. If it loops while thinking, one Mac user fixed that with <code>presence_penalty 1.5</code>. The single-session quality debate since release still favours Qwen3.8-27B as the default.</p>",
+          "text": "Setting up Qwen4-35B-A3B. Download GGUFs dated after 7 December: Qwen updated the MTP module, and since Unsloth builds it into every GGUF, older files presumably carry the old one. Users report draft acceptance rising from about 55% to 75%, and 3–18% faster generation on two RTX 5060 Ti cards. Take the n-gram table at Q8_0, not BF16. Commenters cite Unsloth's measurements of identical mean KLD (0.0352) at 21.8 GB against 41 GB, which saves about 19 GB here. If it loops while thinking, one Mac user fixed that with presence_penalty 1.5 . The single-session quality debate since release still favours Qwen3.8-27B as the default. Single source for each speed and setting, from the MTP thread , the 5060 Ti benchmark , the n-gram PSA and the M4 Pro setup . Unsloth's table is as quoted by commenters, not read at source · 2026-12-08",
+          "status": "single-source",
+          "status_html": "<p>Single source for each speed and setting, from <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yf212f/\" target=\"_blank\" rel=\"noopener noreferrer\">the MTP thread</a>, <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yfsvs7/\" target=\"_blank\" rel=\"noopener noreferrer\">the 5060 Ti benchmark</a>, <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1yfceun/\" target=\"_blank\" rel=\"noopener noreferrer\">the n-gram PSA</a> and <a href=\"https://www.reddit.com/r/ollama/comments/1yfow5g/\" target=\"_blank\" rel=\"noopener noreferrer\">the M4 Pro setup</a>. Unsloth's table is as quoted by commenters, not read at source · 2026-12-08</p>",
+          "updated": "2026-12-08",
+          "sources": [
+            "r/LocalLLaMA",
+            "r/ollama"
           ],
           "due": null,
           "due_label": null
