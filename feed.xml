@@ -5,8 +5,15 @@
   <link href="https://awong-pepperoni.github.io/ai-digest/"/>
   <link rel="self" href="https://awong-pepperoni.github.io/ai-digest/feed.xml"/>
   <id>https://awong-pepperoni.github.io/ai-digest/</id>
-  <updated>2026-12-08T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>Weekly AI digest, 2026-12-11</title>
+    <link href="https://awong-pepperoni.github.io/ai-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:ai/2026-12-11</id>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Anthropic's December research dominated by score. A screenshot of an internal base model switching to an invented language called &amp;quot;Gaberil&amp;quot; topped r/singularity at over 5,400 points. A risk-report update says Anthropic can no longer call the risk from automated AI R&amp;amp;D &amp;quot;low&amp;quot;. The most useful thread was smaller: a 1,477-point r/ClaudeAI complaint that Claude now writes as if to another model, with &lt;code&gt;CLAUDE.md&lt;/code&gt; fixes in the comments. Qwen4-35B-A3B's third week brought a tool-path spelling bug and more NVIDIA speed records, and Ai2 announced a 72.6B open MoE trained with Google.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Weekly AI digest, 2026-12-08</title>
     <link href="https://awong-pepperoni.github.io/ai-digest/"/>
